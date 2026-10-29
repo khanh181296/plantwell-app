@@ -47,7 +47,8 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。",
+    "about": "关于"
   },
   "reminders": {
     "title_other": "{{count}} 盆植物渴了 💧",
@@ -422,5 +423,9 @@
     "asparagusFern": "天门冬",
     "moonCactus": "绯牡丹",
     "custom": "我的植物"
+  },
+  "about": {
+    "version": "版本 {{version}}",
+    "madeBy": "Wellbits Studio 用 💛 打造"
   }
 }

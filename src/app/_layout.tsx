@@ -93,6 +93,7 @@ function RootLayout() {
         <Stack.Screen name="body" />
         <Stack.Screen name="add" />
         <Stack.Screen name="plant" />
+        <Stack.Screen name="about" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="legal/[doc]" />

@@ -519,6 +519,7 @@ export function PlantArt({
   state = 'fine',
   size = 120,
   waterKey = 0,
+  still = false,
 }: {
   shape: Shape
   leaf: string
@@ -528,6 +529,8 @@ export function PlantArt({
   size?: number
   /** Changes each time the plant is watered, to play the watering animation */
   waterKey?: number
+  /** No idle sway: for small pictures in long lists, to spare the battery */
+  still?: boolean
 }) {
   const sway = useSharedValue(0)
   const pour = useSharedValue(0)
@@ -553,12 +556,13 @@ export function PlantArt({
   }))
   const thirsty = state === 'overdue'
   useEffect(() => {
+    if (still) return
     sway.value = withRepeat(
       withTiming(1, { duration: thirsty ? 3600 : 2400, easing: Easing.inOut(Easing.sin) }),
       -1,
       true,
     )
-  }, [sway, thirsty])
+  }, [sway, thirsty, still])
   const plantStyle = useAnimatedStyle(() => ({
     transform: [
       { rotate: `${(sway.value - 0.5) * (thirsty ? 2 : 5)}deg` },

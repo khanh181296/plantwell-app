@@ -154,7 +154,7 @@ export default function AddScreen() {
                   : 'items-center rounded-2xl border-2 border-transparent bg-muted px-1'
               }
             >
-              <PlantArt {...look(CUSTOM, value)} pot={pot} size={54} />
+              <PlantArt {...look(CUSTOM, value)} pot={pot} size={54} still />
             </Pressable>
           ))}
         </Section>

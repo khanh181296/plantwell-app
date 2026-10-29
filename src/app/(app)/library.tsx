@@ -75,7 +75,7 @@ export default function LibraryScreen() {
         testID="species-custom"
         className="flex-row items-center gap-3 rounded-3xl border-2 border-dashed border-clay/60 bg-clay/10 p-3 active:opacity-80"
       >
-        <PlantArt {...look(CUSTOM, 'herb')} pot="cream" size={64} />
+        <PlantArt {...look(CUSTOM, 'herb')} pot="cream" size={64} still />
         <View className="flex-1">
           <Text variant="label">➕ {t('library.customTitle')}</Text>
           <Text variant="caption" tone="muted">
@@ -103,6 +103,7 @@ export default function LibraryScreen() {
                 accent={'accent' in info ? info.accent : undefined}
                 pot={(['clay', 'cream', 'sky', 'sun', 'sage', 'blush'] as const)[index % 6]!}
                 size={90}
+                still
               />
               <Text variant="label" className="text-center" numberOfLines={2}>
                 {names.species(key)}

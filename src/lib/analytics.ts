@@ -5,7 +5,11 @@
 import { isDev } from '@/lib/env'
 
 export type AnalyticsEvent =
-  { name: 'body_profile_saved'; child: boolean } | { name: 'rewarded_spins' }
+  | { name: 'body_profile_saved'; child: boolean }
+  | { name: 'rewarded_spins' }
+  | { name: 'plant_added'; species: string }
+  | { name: 'plant_watered'; species: string; late: boolean }
+  | { name: 'plant_care'; kind: string }
 
 type Properties = Record<string, string | number | boolean | undefined>
 

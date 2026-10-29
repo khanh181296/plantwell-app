@@ -4,7 +4,7 @@ import { captureError } from '../monitoring'
 import { EFFECTS, MUSIC, type MusicTrack, type SoundEffect } from './sources'
 import { useSoundPrefs } from './store'
 
-const MUSIC_VOLUME = 0.35
+const MUSIC_VOLUME = 0.28
 const FADE_MS = 450
 
 const EFFECT_VOLUME: Record<SoundEffect, number> = {
@@ -15,6 +15,8 @@ const EFFECT_VOLUME: Record<SoundEffect, number> = {
   timer: 0.9,
   badge: 0.7,
   whoosh: 0.45,
+  splash: 0.6,
+  sprout: 0.55,
 }
 
 let ready = false

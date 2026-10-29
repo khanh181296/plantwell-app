@@ -17,6 +17,12 @@ const tokens = [
   'input',
   'ring',
   'overlay',
+  'leaf',
+  'clay',
+  'sky',
+  'sun',
+  'soil',
+  'water',
 ]
 
 /** @type {import('tailwindcss').Config} */

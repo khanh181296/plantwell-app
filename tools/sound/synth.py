@@ -287,5 +287,53 @@ jobs = dict(
     sfx_spin=sfx_spin, sfx_win=sfx_win, sfx_tap=sfx_tap, sfx_add=sfx_add,
     sfx_timer=sfx_timer, sfx_badge=sfx_badge, sfx_whoosh=sfx_whoosh,
 )
+
+# ---------------- Plantwell: kalimba garden and water sounds ----------------
+
+def kalimba(freq, dur=1.4):
+    """A thumb-piano tine: warm fundamental, a quick metallic overtone"""
+    return bar(freq, dur, ((1, 1.0, 4.5), (5.9, 0.18, 30), (2.0, 0.12, 9)))
+
+def greenhouse():
+    """Unhurried kalimba tune in D major pentatonic, 4/4 at 84 bpm, loops seamlessly"""
+    beat = 60 / 84; bars = 16; tr = Track(bars * 4 * beat)
+    tune = [
+        [(0, 74), (1, 78), (2, 81), (3, 78)], [(0, 76), (2, 74)], [(0, 71), (1, 74), (2, 76), (3, 78)], [(0, 81), (2, 78)],
+        [(0, 83), (1, 81), (2, 78), (3, 76)], [(0, 78), (2, 74)], [(0, 76), (1, 78), (2, 76), (3, 74)], [(0, 71)],
+        [(0, 74), (1, 76), (2, 78), (3, 81)], [(0, 83), (2, 81)], [(0, 78), (1, 81), (2, 78), (3, 76)], [(0, 74), (2, 76)],
+        [(0, 78), (1, 76), (2, 74), (3, 71)], [(0, 69), (2, 71)], [(0, 74), (1, 76), (2, 74)], [(0, 74)],
+    ]
+    roots = [50, 47, 43, 45, 50, 47, 43, 45, 50, 47, 43, 45, 47, 45, 43, 50]
+    for b, notes in enumerate(tune):
+        for offset, pitch in notes:
+            tr.add((b * 4 + offset) * beat, kalimba(midi(pitch), 1.6), 0.4)
+        r = roots[b]
+        tr.add(b * 4 * beat, kalimba(midi(r), 2.4), 0.3)
+        tr.add((b * 4 + 2) * beat, kalimba(midi(r + 7), 1.6), 0.18)
+    return tr
+
+def sfx_splash():
+    """A water droplet: a rising bloop and a soft sprinkle"""
+    tr = Track(0.7)
+    n = int(0.16 * SR); out = []; phase = 0.0
+    for i in range(n):
+        t = i / SR
+        f = 500 + 1400 * (t / 0.16) ** 1.5
+        phase += 2 * math.pi * f / SR
+        out.append(math.sin(phase) * math.exp(-t * 18) * min(1, i / 30))
+    tr.add(0, out, 0.8, wrap=False)
+    sprinkle = noise(0.5, 9, seed=7, smooth=0.2)
+    tr.add(0.06, sprinkle, 0.12, wrap=False)
+    tr.add(0.12, bar(midi(91), 0.4, ((1, 1, 14),)), 0.18, wrap=False)
+    return tr
+
+def sfx_sprout():
+    """A little sprout popping up: three rising kalimba notes"""
+    tr = Track(1.2)
+    for k, m in enumerate((74, 78, 83)):
+        tr.add(k * 0.08, kalimba(midi(m), 1.0), 0.5, wrap=False)
+    return tr
+
+jobs.update(music_greenhouse=greenhouse, sfx_splash=sfx_splash, sfx_sprout=sfx_sprout)
 only = sys.argv[2:] or list(jobs)
 for name in only: finish(jobs[name](), name, 0.7 if name.startswith('music') else 0.85)

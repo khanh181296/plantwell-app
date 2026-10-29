@@ -18,8 +18,10 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Shelf",
+    "settings": "Settings",
+    "library": "Plants",
+    "journal": "Journal"
   },
   "settings": {
     "title": "Settings",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title_one": "{{count}} plant is thirsty 💧",
+    "title_other": "{{count}} plants are thirsty 💧",
+    "body": "Time to water {{names}}.",
+    "bodyMore": "Time to water {{names}} and {{count}} more."
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "A happy home for your houseplants. Pick your language.",
+    "remindersHint": "A morning nudge only on days a plant needs water",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -188,13 +192,179 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
   "meals": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "garden": {
+    "greeting": {
+      "night": "Night owl? 🌙",
+      "morning": "Good morning ☀️",
+      "afternoon": "Good afternoon 🌤️",
+      "evening": "Good evening 🌇"
+    },
+    "title": "My plant shelf",
+    "moodEmpty": "Add your first plant and we will remember when it needs water.",
+    "moodHappy": "Everyone is happy and hydrated 🌿",
+    "moodDue_one": "{{count}} plant would love a drink",
+    "moodDue_other": "{{count}} plants would love a drink",
+    "dueTitle": "Water today",
+    "late_one": "{{count}} day late",
+    "late_other": "{{count}} days late",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "inDays_one": "In {{count}} day",
+    "inDays_other": "In {{count}} days",
+    "watered": "{{name}} says thank you! 💧",
+    "waterLabel": "Water {{name}}",
+    "water": "Water",
+    "shelf": "Shelf",
+    "count_one": "{{count}} plant",
+    "count_other": "{{count}} plants",
+    "emptyTitle": "Your shelf is empty",
+    "emptyHint": "Pick a plant from the library to start.",
+    "soilTip": "Tip: push a finger into the soil. If the top few centimetres are still damp, wait a day or two.",
+    "add": "Add plant"
+  },
+  "library": {
+    "title": "Plant library",
+    "hint": "Tap a plant to see how to care for it and add it to your shelf.",
+    "search": "Search plants",
+    "filters": {
+      "all": "All",
+      "easy": "🌱 Easy care",
+      "petSafe": "🐾 Pet-safe",
+      "lowLight": "🌥️ Low light",
+      "herbs": "🌿 Herbs"
+    },
+    "every_one": "Every {{count}} day",
+    "every_other": "Every {{count}} days",
+    "toxicShort": "Toxic to pets",
+    "petSafeShort": "Pet-safe",
+    "empty": "No plants match."
+  },
+  "care": {
+    "light": "Light",
+    "humidity": "Humidity",
+    "difficulty": "Care",
+    "water": "Water",
+    "lights": {
+      "low": "Low light is fine",
+      "medium": "Bright, indirect",
+      "bright": "Lots of bright light",
+      "sun": "Direct sun"
+    },
+    "humidities": {
+      "dry": "Likes it dry",
+      "normal": "Normal room",
+      "humid": "Loves humidity"
+    },
+    "difficulties": {
+      "easy": "Easy",
+      "medium": "Some attention",
+      "tricky": "A bit fussy"
+    },
+    "toxicTitle": "Keep away from pets",
+    "toxicHint": "Listed by the ASPCA as toxic to cats or dogs. Place it out of reach of pets and small children.",
+    "petSafeTitle": "Pet-safe",
+    "petSafeHint": "Listed by the ASPCA as non-toxic to cats and dogs. Nibbling can still upset a tummy."
+  },
+  "add": {
+    "added": "{{name}} is on your shelf 🌱",
+    "save": "Add to my shelf",
+    "name": "Nickname (optional)",
+    "pot": "Pot colour",
+    "room": "Room",
+    "lastWatered": "Last watered",
+    "daysAgo_one": "{{count}} day ago",
+    "daysAgo_other": "{{count}} days ago",
+    "every": "Water every"
+  },
+  "pots": {
+    "clay": "Terracotta",
+    "sky": "Sky blue",
+    "sun": "Sunny yellow",
+    "cream": "Cream",
+    "sage": "Sage green",
+    "blush": "Blush pink"
+  },
+  "rooms": {
+    "living": "Living room",
+    "bedroom": "Bedroom",
+    "kitchen": "Kitchen",
+    "balcony": "Balcony",
+    "office": "Office",
+    "bathroom": "Bathroom"
+  },
+  "plant": {
+    "missing": "Plant not found",
+    "fed": "Fed 🌼",
+    "snoozed_one": "Okay, we will ask again in {{count}} day",
+    "snoozed_other": "Okay, we will ask again in {{count}} days",
+    "removeConfirm": "Remove {{name}}?",
+    "removeHint": "Its care history will be removed too.",
+    "nextWater": "Next watering",
+    "stillDamp": "Soil still damp",
+    "feed": "Plant food",
+    "feedDue": "Time for a feed (spring and summer)",
+    "feedEvery_one": "Every {{count}} day in spring and summer",
+    "feedEvery_other": "Every {{count}} days in spring and summer",
+    "feedNow": "Fed",
+    "history": "Care history",
+    "kinds": {
+      "water": "Watered",
+      "feed": "Fed",
+      "mist": "Misted",
+      "snooze": "Soil still damp"
+    },
+    "remove": "Remove plant"
+  },
+  "journal": {
+    "title": "Care journal",
+    "streak_one": "day of care in a row",
+    "streak_other": "days of care in a row",
+    "waterings": "waterings",
+    "plants": "plants",
+    "chart": "Care in the last 14 days",
+    "history": "Recent care",
+    "empty": "Watering and feeding you log will show up here.",
+    "removedPlant": "Removed plant"
+  },
+  "species": {
+    "snakePlant": "Snake plant",
+    "pothos": "Pothos",
+    "zzPlant": "ZZ plant",
+    "peaceLily": "Peace lily",
+    "monstera": "Monstera",
+    "philodendron": "Philodendron",
+    "moneyPlant": "Marble queen pothos",
+    "aglaonema": "Chinese evergreen",
+    "dieffenbachia": "Dumb cane",
+    "dracaena": "Dracaena",
+    "luckyBamboo": "Lucky bamboo",
+    "spiderPlant": "Spider plant",
+    "parlorPalm": "Parlor palm",
+    "arecaPalm": "Areca palm",
+    "bostonFern": "Boston fern",
+    "calathea": "Calathea",
+    "fittonia": "Nerve plant",
+    "fiddleLeaf": "Fiddle-leaf fig",
+    "rubberPlant": "Rubber plant",
+    "moneyTree": "Money tree",
+    "englishIvy": "English ivy",
+    "stringOfPearls": "String of pearls",
+    "echeveria": "Echeveria",
+    "haworthia": "Haworthia",
+    "jadePlant": "Jade plant",
+    "aloe": "Aloe vera",
+    "cactus": "Cactus",
+    "christmasCactus": "Christmas cactus",
+    "orchid": "Moth orchid",
+    "miniRose": "Mini rose",
+    "jasmine": "Jasmine",
+    "basil": "Basil",
+    "mint": "Mint",
+    "rosemary": "Rosemary"
   }
 }

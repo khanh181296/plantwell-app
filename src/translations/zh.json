@@ -17,8 +17,10 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
-    "settings": "设置"
+    "home": "植物架",
+    "settings": "设置",
+    "library": "图鉴",
+    "journal": "日记"
   },
   "settings": {
     "title": "设置",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "title_other": "{{count}} 盆植物渴了 💧",
+    "body": "该给{{names}}浇水了。",
+    "bodyMore": "该给{{names}}和另外 {{count}} 盆浇水了。"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "给你的绿植一个快乐的家。请选择语言。",
+    "remindersHint": "只在有植物需要浇水的日子，早上提醒一次",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -187,13 +190,170 @@
     "noEmail": "意见箱尚未设置。",
     "noMailApp": "找不到邮件应用，请发送到 {{email}}"
   },
-  "home": {
-    "title": "你好！👋",
-    "hint": "这里是 {{app}} 的家。每个 Wellbits 应用都从这里开始。"
-  },
   "meals": {
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "garden": {
+    "greeting": {
+      "night": "夜猫子？🌙",
+      "morning": "早上好 ☀️",
+      "afternoon": "下午好 🌤️",
+      "evening": "晚上好 🌇"
+    },
+    "title": "我的植物架",
+    "moodEmpty": "添加第一盆植物，我们会帮你记住浇水的日子。",
+    "moodHappy": "大家都开心又水润 🌿",
+    "moodDue_other": "{{count}} 盆植物想喝水了",
+    "dueTitle": "今天要浇水",
+    "late_other": "晚了 {{count}} 天",
+    "today": "今天",
+    "tomorrow": "明天",
+    "inDays_other": "{{count}} 天后",
+    "watered": "{{name}}说谢谢你！💧",
+    "waterLabel": "给{{name}}浇水",
+    "water": "浇水",
+    "shelf": "植物架",
+    "count_other": "{{count}} 盆",
+    "emptyTitle": "植物架还是空的",
+    "emptyHint": "从图鉴里选一盆植物开始吧。",
+    "soilTip": "小贴士：把手指插进土里，如果表面几厘米还湿，就再等一两天。",
+    "add": "添加植物"
+  },
+  "library": {
+    "title": "植物图鉴",
+    "hint": "点按植物查看养护方法，并添加到植物架。",
+    "search": "搜索植物",
+    "filters": {
+      "all": "全部",
+      "easy": "🌱 好养",
+      "petSafe": "🐾 对宠物安全",
+      "lowLight": "🌥️ 耐阴",
+      "herbs": "🌿 香草"
+    },
+    "every_other": "每 {{count}} 天",
+    "toxicShort": "对宠物有毒",
+    "petSafeShort": "对宠物安全",
+    "empty": "没有符合的植物。"
+  },
+  "care": {
+    "light": "光照",
+    "humidity": "湿度",
+    "difficulty": "难度",
+    "water": "浇水",
+    "lights": {
+      "low": "耐阴",
+      "medium": "明亮散射光",
+      "bright": "充足光照",
+      "sun": "直射阳光"
+    },
+    "humidities": {
+      "dry": "喜干",
+      "normal": "普通",
+      "humid": "喜湿"
+    },
+    "difficulties": {
+      "easy": "容易",
+      "medium": "需要留心",
+      "tricky": "有点娇气"
+    },
+    "toxicTitle": "远离宠物",
+    "toxicHint": "ASPCA 将其列为对猫或狗有毒。请放在宠物和小孩够不到的地方。",
+    "petSafeTitle": "对宠物安全",
+    "petSafeHint": "ASPCA 将其列为对猫狗无毒。啃多了仍可能肠胃不适。"
+  },
+  "add": {
+    "added": "{{name}}已上架 🌱",
+    "save": "添加到植物架",
+    "name": "昵称（可选）",
+    "pot": "花盆颜色",
+    "room": "摆放位置",
+    "lastWatered": "上次浇水",
+    "daysAgo_other": "{{count}} 天前",
+    "every": "浇水间隔"
+  },
+  "pots": {
+    "clay": "陶土色",
+    "sky": "天蓝",
+    "sun": "阳光黄",
+    "cream": "奶油色",
+    "sage": "鼠尾草绿",
+    "blush": "腮红粉"
+  },
+  "rooms": {
+    "living": "客厅",
+    "bedroom": "卧室",
+    "kitchen": "厨房",
+    "balcony": "阳台",
+    "office": "办公室",
+    "bathroom": "浴室"
+  },
+  "plant": {
+    "missing": "找不到这盆植物",
+    "fed": "已施肥 🌼",
+    "snoozed_other": "好的，{{count}} 天后再提醒你",
+    "removeConfirm": "删除{{name}}？",
+    "removeHint": "它的养护记录也会被删除。",
+    "nextWater": "下次浇水",
+    "stillDamp": "土还湿着",
+    "feed": "施肥",
+    "feedDue": "该施肥了（春夏）",
+    "feedEvery_other": "春夏每 {{count}} 天",
+    "feedNow": "已施肥",
+    "history": "养护记录",
+    "kinds": {
+      "water": "浇水",
+      "feed": "施肥",
+      "mist": "喷雾",
+      "snooze": "土还湿"
+    },
+    "remove": "删除植物"
+  },
+  "journal": {
+    "title": "养护日记",
+    "streak_other": "天连续养护",
+    "waterings": "次浇水",
+    "plants": "盆植物",
+    "chart": "最近 14 天养护",
+    "history": "最近养护",
+    "empty": "记录的浇水和施肥会显示在这里。",
+    "removedPlant": "已删除的植物"
+  },
+  "species": {
+    "snakePlant": "虎尾兰",
+    "pothos": "绿萝",
+    "zzPlant": "金钱树",
+    "peaceLily": "白掌",
+    "monstera": "龟背竹",
+    "philodendron": "喜林芋",
+    "moneyPlant": "大理石绿萝",
+    "aglaonema": "万年青",
+    "dieffenbachia": "花叶万年青",
+    "dracaena": "龙血树",
+    "luckyBamboo": "富贵竹",
+    "spiderPlant": "吊兰",
+    "parlorPalm": "袖珍椰子",
+    "arecaPalm": "散尾葵",
+    "bostonFern": "波士顿蕨",
+    "calathea": "肖竹芋",
+    "fittonia": "网纹草",
+    "fiddleLeaf": "琴叶榕",
+    "rubberPlant": "橡皮树",
+    "moneyTree": "发财树",
+    "englishIvy": "常春藤",
+    "stringOfPearls": "珍珠吊兰",
+    "echeveria": "石莲花",
+    "haworthia": "十二卷",
+    "jadePlant": "玉树",
+    "aloe": "芦荟",
+    "cactus": "仙人掌",
+    "christmasCactus": "蟹爪兰",
+    "orchid": "蝴蝶兰",
+    "miniRose": "微型月季",
+    "jasmine": "茉莉花",
+    "basil": "罗勒",
+    "mint": "薄荷",
+    "rosemary": "迷迭香"
   }
 }

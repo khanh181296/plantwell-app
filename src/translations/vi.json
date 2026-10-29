@@ -18,8 +18,10 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Kệ cây",
+    "settings": "Cài đặt",
+    "library": "Thư viện",
+    "journal": "Nhật ký"
   },
   "settings": {
     "title": "Cài đặt",
@@ -49,8 +51,9 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title_other": "{{count}} cây đang khát nước 💧",
+    "body": "Đến giờ tưới {{names}} rồi.",
+    "bodyMore": "Đến giờ tưới {{names}} và {{count}} cây khác."
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Ngôi nhà vui vẻ cho cây cảnh của bạn. Chọn ngôn ngữ nhé.",
+    "remindersHint": "Nhắc mỗi sáng, chỉ vào ngày có cây cần tưới",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -188,13 +191,170 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
   "meals": {
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "garden": {
+    "greeting": {
+      "night": "Cú đêm à? 🌙",
+      "morning": "Chào buổi sáng ☀️",
+      "afternoon": "Chào buổi chiều 🌤️",
+      "evening": "Chào buổi tối 🌇"
+    },
+    "title": "Kệ cây của tôi",
+    "moodEmpty": "Thêm cây đầu tiên, Plantwell sẽ nhớ giúp bạn ngày tưới.",
+    "moodHappy": "Cả vườn đều vui và đủ nước 🌿",
+    "moodDue_other": "{{count}} cây đang muốn uống nước",
+    "dueTitle": "Cần tưới hôm nay",
+    "late_other": "Trễ {{count}} ngày",
+    "today": "Hôm nay",
+    "tomorrow": "Ngày mai",
+    "inDays_other": "Còn {{count}} ngày",
+    "watered": "{{name}} cảm ơn bạn! 💧",
+    "waterLabel": "Tưới {{name}}",
+    "water": "Tưới",
+    "shelf": "Kệ cây",
+    "count_other": "{{count}} cây",
+    "emptyTitle": "Kệ cây còn trống",
+    "emptyHint": "Chọn một cây trong thư viện để bắt đầu.",
+    "soilTip": "Mẹo: ấn ngón tay vào đất. Nếu vài phân trên cùng còn ẩm, hãy đợi thêm một hai ngày.",
+    "add": "Thêm cây"
+  },
+  "library": {
+    "title": "Thư viện cây",
+    "hint": "Chạm vào cây để xem cách chăm và thêm vào kệ.",
+    "search": "Tìm cây",
+    "filters": {
+      "all": "Tất cả",
+      "easy": "🌱 Dễ chăm",
+      "petSafe": "🐾 An toàn cho thú cưng",
+      "lowLight": "🌥️ Ít nắng",
+      "herbs": "🌿 Rau thơm"
+    },
+    "every_other": "{{count}} ngày/lần",
+    "toxicShort": "Độc với thú cưng",
+    "petSafeShort": "An toàn cho thú cưng",
+    "empty": "Không có cây nào phù hợp."
+  },
+  "care": {
+    "light": "Ánh sáng",
+    "humidity": "Độ ẩm",
+    "difficulty": "Độ khó",
+    "water": "Tưới nước",
+    "lights": {
+      "low": "Ít sáng vẫn sống",
+      "medium": "Sáng, tránh nắng gắt",
+      "bright": "Cần nhiều ánh sáng",
+      "sun": "Nắng trực tiếp"
+    },
+    "humidities": {
+      "dry": "Ưa khô",
+      "normal": "Bình thường",
+      "humid": "Ưa ẩm"
+    },
+    "difficulties": {
+      "easy": "Dễ chăm",
+      "medium": "Cần để ý",
+      "tricky": "Hơi khó tính"
+    },
+    "toxicTitle": "Để xa thú cưng",
+    "toxicHint": "ASPCA xếp cây này vào loại độc với mèo hoặc chó. Hãy đặt xa tầm với của thú cưng và trẻ nhỏ.",
+    "petSafeTitle": "An toàn cho thú cưng",
+    "petSafeHint": "ASPCA xếp cây này vào loại không độc với mèo và chó. Ăn nhiều vẫn có thể gây khó tiêu."
+  },
+  "add": {
+    "added": "{{name}} đã lên kệ 🌱",
+    "save": "Thêm vào kệ",
+    "name": "Tên gọi (không bắt buộc)",
+    "pot": "Màu chậu",
+    "room": "Đặt ở đâu",
+    "lastWatered": "Lần tưới gần nhất",
+    "daysAgo_other": "{{count}} ngày trước",
+    "every": "Tưới mỗi"
+  },
+  "pots": {
+    "clay": "Đất nung",
+    "sky": "Xanh trời",
+    "sun": "Vàng nắng",
+    "cream": "Kem",
+    "sage": "Xanh lá nhạt",
+    "blush": "Hồng phấn"
+  },
+  "rooms": {
+    "living": "Phòng khách",
+    "bedroom": "Phòng ngủ",
+    "kitchen": "Bếp",
+    "balcony": "Ban công",
+    "office": "Văn phòng",
+    "bathroom": "Phòng tắm"
+  },
+  "plant": {
+    "missing": "Không tìm thấy cây",
+    "fed": "Đã bón phân 🌼",
+    "snoozed_other": "Được rồi, {{count}} ngày nữa sẽ nhắc lại",
+    "removeConfirm": "Xoá {{name}}?",
+    "removeHint": "Lịch sử chăm sóc của cây cũng sẽ bị xoá.",
+    "nextWater": "Lần tưới tới",
+    "stillDamp": "Đất còn ẩm",
+    "feed": "Bón phân",
+    "feedDue": "Đến lúc bón phân (xuân và hè)",
+    "feedEvery_other": "{{count}} ngày/lần vào xuân và hè",
+    "feedNow": "Đã bón",
+    "history": "Lịch sử chăm sóc",
+    "kinds": {
+      "water": "Đã tưới",
+      "feed": "Đã bón phân",
+      "mist": "Đã phun sương",
+      "snooze": "Đất còn ẩm"
+    },
+    "remove": "Xoá cây"
+  },
+  "journal": {
+    "title": "Nhật ký chăm cây",
+    "streak_other": "ngày chăm liên tiếp",
+    "waterings": "lần tưới",
+    "plants": "cây",
+    "chart": "Chăm sóc 14 ngày qua",
+    "history": "Chăm sóc gần đây",
+    "empty": "Những lần tưới và bón phân sẽ hiện ở đây.",
+    "removedPlant": "Cây đã xoá"
+  },
+  "species": {
+    "snakePlant": "Lưỡi hổ",
+    "pothos": "Trầu bà",
+    "zzPlant": "Kim tiền",
+    "peaceLily": "Lan ý",
+    "monstera": "Trầu bà lá xẻ",
+    "philodendron": "Trầu bà đế vương",
+    "moneyPlant": "Trầu bà cẩm thạch",
+    "aglaonema": "Vạn niên thanh",
+    "dieffenbachia": "Môn trường sinh",
+    "dracaena": "Phát tài",
+    "luckyBamboo": "Phát lộc",
+    "spiderPlant": "Cỏ lan chi",
+    "parlorPalm": "Cau tiểu trâm",
+    "arecaPalm": "Cau vàng",
+    "bostonFern": "Dương xỉ",
+    "calathea": "Đuôi công",
+    "fittonia": "Cẩm nhung",
+    "fiddleLeaf": "Bàng Singapore",
+    "rubberPlant": "Đa búp đỏ",
+    "moneyTree": "Kim ngân",
+    "englishIvy": "Thường xuân",
+    "stringOfPearls": "Dây ngọc bích",
+    "echeveria": "Sen đá",
+    "haworthia": "Sen đá ngọc",
+    "jadePlant": "Ngọc bích",
+    "aloe": "Nha đam",
+    "cactus": "Xương rồng",
+    "christmasCactus": "Càng cua",
+    "orchid": "Lan hồ điệp",
+    "miniRose": "Hồng tỉ muội",
+    "jasmine": "Hoa nhài",
+    "basil": "Húng quế",
+    "mint": "Bạc hà",
+    "rosemary": "Hương thảo"
   }
 }

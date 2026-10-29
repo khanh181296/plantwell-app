@@ -17,8 +17,10 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
-    "settings": "設定"
+    "home": "棚",
+    "settings": "設定",
+    "library": "図鑑",
+    "journal": "日記"
   },
   "settings": {
     "title": "設定",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "この端末のすべてのデータと設定が削除され、元に戻せません。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "title_other": "{{count}}鉢がのどカラカラ 💧",
+    "body": "{{names}}に水やりの時間です。",
+    "bodyMore": "{{names}}ほか{{count}}鉢に水やりの時間です。"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "観葉植物のためのハッピーなおうち。言語を選んでください。",
+    "remindersHint": "水やりが必要な日だけ、朝にお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -187,13 +190,170 @@
     "noEmail": "ご意見箱はまだ設定されていません。",
     "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
   },
-  "home": {
-    "title": "こんにちは！👋",
-    "hint": "ここが{{app}}のおうちです。Wellbitsのアプリはここから始まります。"
-  },
   "meals": {
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "garden": {
+    "greeting": {
+      "night": "夜ふかし？ 🌙",
+      "morning": "おはよう ☀️",
+      "afternoon": "こんにちは 🌤️",
+      "evening": "こんばんは 🌇"
+    },
+    "title": "わたしの植物棚",
+    "moodEmpty": "最初の植物を追加すると、水やりの日を覚えておきます。",
+    "moodHappy": "みんな元気でうるおっています 🌿",
+    "moodDue_other": "{{count}}鉢がお水を待っています",
+    "dueTitle": "今日の水やり",
+    "late_other": "{{count}}日遅れ",
+    "today": "今日",
+    "tomorrow": "明日",
+    "inDays_other": "あと{{count}}日",
+    "watered": "{{name}}がありがとうって！ 💧",
+    "waterLabel": "{{name}}に水やり",
+    "water": "水やり",
+    "shelf": "棚",
+    "count_other": "{{count}}鉢",
+    "emptyTitle": "棚はまだ空っぽ",
+    "emptyHint": "図鑑から植物を選んで始めましょう。",
+    "soilTip": "ヒント：土に指を入れてみて。表面から数cmがまだ湿っていたら、1〜2日待ちましょう。",
+    "add": "植物を追加"
+  },
+  "library": {
+    "title": "植物図鑑",
+    "hint": "植物をタップすると育て方が見られ、棚に追加できます。",
+    "search": "植物を検索",
+    "filters": {
+      "all": "すべて",
+      "easy": "🌱 育てやすい",
+      "petSafe": "🐾 ペットに安全",
+      "lowLight": "🌥️ 日陰OK",
+      "herbs": "🌿 ハーブ"
+    },
+    "every_other": "{{count}}日ごと",
+    "toxicShort": "ペットに有毒",
+    "petSafeShort": "ペットに安全",
+    "empty": "該当する植物がありません。"
+  },
+  "care": {
+    "light": "日当たり",
+    "humidity": "湿度",
+    "difficulty": "育てやすさ",
+    "water": "水やり",
+    "lights": {
+      "low": "日陰でもOK",
+      "medium": "明るい日陰",
+      "bright": "たっぷりの明るさ",
+      "sun": "直射日光"
+    },
+    "humidities": {
+      "dry": "乾燥ぎみが好き",
+      "normal": "ふつう",
+      "humid": "湿気が好き"
+    },
+    "difficulties": {
+      "easy": "かんたん",
+      "medium": "少し気配り",
+      "tricky": "ちょっと気難しい"
+    },
+    "toxicTitle": "ペットから離して",
+    "toxicHint": "ASPCAが猫や犬に有毒としている植物です。ペットや小さな子どもの手が届かない場所に置きましょう。",
+    "petSafeTitle": "ペットに安全",
+    "petSafeHint": "ASPCAが猫と犬に無毒としている植物です。それでも食べすぎるとおなかをこわすことがあります。"
+  },
+  "add": {
+    "added": "{{name}}を棚に置きました 🌱",
+    "save": "棚に追加",
+    "name": "ニックネーム（任意）",
+    "pot": "鉢の色",
+    "room": "置き場所",
+    "lastWatered": "最後の水やり",
+    "daysAgo_other": "{{count}}日前",
+    "every": "水やりの間隔"
+  },
+  "pots": {
+    "clay": "テラコッタ",
+    "sky": "スカイブルー",
+    "sun": "サニーイエロー",
+    "cream": "クリーム",
+    "sage": "セージグリーン",
+    "blush": "ピンク"
+  },
+  "rooms": {
+    "living": "リビング",
+    "bedroom": "寝室",
+    "kitchen": "キッチン",
+    "balcony": "ベランダ",
+    "office": "オフィス",
+    "bathroom": "浴室"
+  },
+  "plant": {
+    "missing": "植物が見つかりません",
+    "fed": "肥料をあげました 🌼",
+    "snoozed_other": "わかりました。{{count}}日後にまたお知らせします",
+    "removeConfirm": "{{name}}を削除しますか？",
+    "removeHint": "お世話の記録も削除されます。",
+    "nextWater": "次の水やり",
+    "stillDamp": "土がまだ湿っている",
+    "feed": "肥料",
+    "feedDue": "肥料の時期です（春・夏）",
+    "feedEvery_other": "春・夏は{{count}}日ごと",
+    "feedNow": "あげた",
+    "history": "お世話の記録",
+    "kinds": {
+      "water": "水やり",
+      "feed": "肥料",
+      "mist": "葉水",
+      "snooze": "土が湿っていた"
+    },
+    "remove": "植物を削除"
+  },
+  "journal": {
+    "title": "お世話日記",
+    "streak_other": "日連続でお世話",
+    "waterings": "水やり回数",
+    "plants": "鉢",
+    "chart": "過去14日のお世話",
+    "history": "最近のお世話",
+    "empty": "水やりや肥料の記録がここに表示されます。",
+    "removedPlant": "削除した植物"
+  },
+  "species": {
+    "snakePlant": "サンスベリア",
+    "pothos": "ポトス",
+    "zzPlant": "ザミオクルカス",
+    "peaceLily": "スパティフィラム",
+    "monstera": "モンステラ",
+    "philodendron": "フィロデンドロン",
+    "moneyPlant": "マーブルクイーン",
+    "aglaonema": "アグラオネマ",
+    "dieffenbachia": "ディフェンバキア",
+    "dracaena": "ドラセナ",
+    "luckyBamboo": "ミリオンバンブー",
+    "spiderPlant": "オリヅルラン",
+    "parlorPalm": "テーブルヤシ",
+    "arecaPalm": "アレカヤシ",
+    "bostonFern": "ボストンファーン",
+    "calathea": "カラテア",
+    "fittonia": "フィットニア",
+    "fiddleLeaf": "カシワバゴム",
+    "rubberPlant": "インドゴムノキ",
+    "moneyTree": "パキラ",
+    "englishIvy": "アイビー",
+    "stringOfPearls": "グリーンネックレス",
+    "echeveria": "エケベリア",
+    "haworthia": "ハオルチア",
+    "jadePlant": "金のなる木",
+    "aloe": "アロエ",
+    "cactus": "サボテン",
+    "christmasCactus": "シャコバサボテン",
+    "orchid": "コチョウラン",
+    "miniRose": "ミニバラ",
+    "jasmine": "ジャスミン",
+    "basil": "バジル",
+    "mint": "ミント",
+    "rosemary": "ローズマリー"
   }
 }

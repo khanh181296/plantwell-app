@@ -18,8 +18,10 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Estante",
+    "settings": "Ajustes",
+    "library": "Plantas",
+    "journal": "Diario"
   },
   "settings": {
     "title": "Ajustes",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title_one": "{{count}} planta tiene sed 💧",
+    "title_other": "{{count}} plantas tienen sed 💧",
+    "body": "Hora de regar {{names}}.",
+    "bodyMore": "Hora de regar {{names}} y {{count}} más."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Un hogar feliz para tus plantas. Elige tu idioma.",
+    "remindersHint": "Un aviso por la mañana solo los días que toca regar",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -188,13 +192,179 @@
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   },
-  "home": {
-    "title": "¡Hola! 👋",
-    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
-  },
   "meals": {
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "garden": {
+    "greeting": {
+      "night": "¿Noctámbulo? 🌙",
+      "morning": "Buenos días ☀️",
+      "afternoon": "Buenas tardes 🌤️",
+      "evening": "Buenas noches 🌇"
+    },
+    "title": "Mi estante de plantas",
+    "moodEmpty": "Añade tu primera planta y recordaremos cuándo regarla.",
+    "moodHappy": "Todas felices y bien regadas 🌿",
+    "moodDue_one": "{{count}} planta quiere agua",
+    "moodDue_other": "{{count}} plantas quieren agua",
+    "dueTitle": "Regar hoy",
+    "late_one": "{{count}} día tarde",
+    "late_other": "{{count}} días tarde",
+    "today": "Hoy",
+    "tomorrow": "Mañana",
+    "inDays_one": "En {{count}} día",
+    "inDays_other": "En {{count}} días",
+    "watered": "¡{{name}} te da las gracias! 💧",
+    "waterLabel": "Regar {{name}}",
+    "water": "Regar",
+    "shelf": "Estante",
+    "count_one": "{{count}} planta",
+    "count_other": "{{count}} plantas",
+    "emptyTitle": "Tu estante está vacío",
+    "emptyHint": "Elige una planta de la biblioteca para empezar.",
+    "soilTip": "Consejo: mete un dedo en la tierra. Si los primeros centímetros siguen húmedos, espera un día o dos.",
+    "add": "Añadir planta"
+  },
+  "library": {
+    "title": "Biblioteca de plantas",
+    "hint": "Toca una planta para ver sus cuidados y añadirla a tu estante.",
+    "search": "Buscar plantas",
+    "filters": {
+      "all": "Todas",
+      "easy": "🌱 Fáciles",
+      "petSafe": "🐾 Seguras para mascotas",
+      "lowLight": "🌥️ Poca luz",
+      "herbs": "🌿 Aromáticas"
+    },
+    "every_one": "Cada {{count}} día",
+    "every_other": "Cada {{count}} días",
+    "toxicShort": "Tóxica para mascotas",
+    "petSafeShort": "Segura para mascotas",
+    "empty": "Ninguna planta coincide."
+  },
+  "care": {
+    "light": "Luz",
+    "humidity": "Humedad",
+    "difficulty": "Cuidado",
+    "water": "Riego",
+    "lights": {
+      "low": "Aguanta poca luz",
+      "medium": "Luminosa, indirecta",
+      "bright": "Mucha luz",
+      "sun": "Sol directo"
+    },
+    "humidities": {
+      "dry": "Le gusta seco",
+      "normal": "Normal",
+      "humid": "Ama la humedad"
+    },
+    "difficulties": {
+      "easy": "Fácil",
+      "medium": "Algo de atención",
+      "tricky": "Un poco exigente"
+    },
+    "toxicTitle": "Lejos de las mascotas",
+    "toxicHint": "La ASPCA la considera tóxica para gatos o perros. Colócala fuera del alcance de mascotas y niños pequeños.",
+    "petSafeTitle": "Segura para mascotas",
+    "petSafeHint": "La ASPCA la considera no tóxica para gatos y perros. Mordisquearla aún puede sentar mal."
+  },
+  "add": {
+    "added": "{{name}} ya está en tu estante 🌱",
+    "save": "Añadir a mi estante",
+    "name": "Apodo (opcional)",
+    "pot": "Color de la maceta",
+    "room": "Habitación",
+    "lastWatered": "Último riego",
+    "daysAgo_one": "Hace {{count}} día",
+    "daysAgo_other": "Hace {{count}} días",
+    "every": "Regar cada"
+  },
+  "pots": {
+    "clay": "Terracota",
+    "sky": "Azul cielo",
+    "sun": "Amarillo sol",
+    "cream": "Crema",
+    "sage": "Verde salvia",
+    "blush": "Rosa"
+  },
+  "rooms": {
+    "living": "Salón",
+    "bedroom": "Dormitorio",
+    "kitchen": "Cocina",
+    "balcony": "Balcón",
+    "office": "Oficina",
+    "bathroom": "Baño"
+  },
+  "plant": {
+    "missing": "Planta no encontrada",
+    "fed": "Abonada 🌼",
+    "snoozed_one": "Vale, volveremos a avisar en {{count}} día",
+    "snoozed_other": "Vale, volveremos a avisar en {{count}} días",
+    "removeConfirm": "¿Quitar {{name}}?",
+    "removeHint": "También se borrará su historial de cuidados.",
+    "nextWater": "Próximo riego",
+    "stillDamp": "Tierra aún húmeda",
+    "feed": "Abono",
+    "feedDue": "Toca abonar (primavera y verano)",
+    "feedEvery_one": "Cada {{count}} día en primavera y verano",
+    "feedEvery_other": "Cada {{count}} días en primavera y verano",
+    "feedNow": "Abonada",
+    "history": "Historial de cuidados",
+    "kinds": {
+      "water": "Regada",
+      "feed": "Abonada",
+      "mist": "Pulverizada",
+      "snooze": "Tierra aún húmeda"
+    },
+    "remove": "Quitar planta"
+  },
+  "journal": {
+    "title": "Diario de cuidados",
+    "streak_one": "día seguido cuidando",
+    "streak_other": "días seguidos cuidando",
+    "waterings": "riegos",
+    "plants": "plantas",
+    "chart": "Cuidados de los últimos 14 días",
+    "history": "Cuidados recientes",
+    "empty": "Aquí aparecerán los riegos y abonados que anotes.",
+    "removedPlant": "Planta eliminada"
+  },
+  "species": {
+    "snakePlant": "Lengua de suegra",
+    "pothos": "Potus",
+    "zzPlant": "Zamioculca",
+    "peaceLily": "Espatifilo",
+    "monstera": "Costilla de Adán",
+    "philodendron": "Filodendro",
+    "moneyPlant": "Potus marmoleado",
+    "aglaonema": "Aglaonema",
+    "dieffenbachia": "Difenbaquia",
+    "dracaena": "Dracena",
+    "luckyBamboo": "Bambú de la suerte",
+    "spiderPlant": "Cinta",
+    "parlorPalm": "Palmera de salón",
+    "arecaPalm": "Palmera areca",
+    "bostonFern": "Helecho de Boston",
+    "calathea": "Calathea",
+    "fittonia": "Fitonia",
+    "fiddleLeaf": "Ficus lira",
+    "rubberPlant": "Ficus elástica",
+    "moneyTree": "Pachira",
+    "englishIvy": "Hiedra",
+    "stringOfPearls": "Rosario",
+    "echeveria": "Echeveria",
+    "haworthia": "Haworthia",
+    "jadePlant": "Árbol de jade",
+    "aloe": "Aloe vera",
+    "cactus": "Cactus",
+    "christmasCactus": "Cactus de Navidad",
+    "orchid": "Orquídea mariposa",
+    "miniRose": "Rosa mini",
+    "jasmine": "Jazmín",
+    "basil": "Albahaca",
+    "mint": "Menta",
+    "rosemary": "Romero"
   }
 }

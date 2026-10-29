@@ -17,8 +17,10 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "선반",
+    "settings": "설정",
+    "library": "식물",
+    "journal": "기록"
   },
   "settings": {
     "title": "설정",
@@ -48,8 +50,9 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title_other": "목마른 식물 {{count}}개 💧",
+    "body": "{{names}}에 물 줄 시간이에요.",
+    "bodyMore": "{{names}} 외 {{count}}개에 물 줄 시간이에요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +164,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "반려식물을 위한 행복한 집. 언어를 골라 주세요.",
+    "remindersHint": "물 줄 식물이 있는 날 아침에만 알려 드려요",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -187,13 +190,170 @@
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   },
-  "home": {
-    "title": "안녕하세요! 👋",
-    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
-  },
   "meals": {
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "garden": {
+    "greeting": {
+      "night": "아직 안 자요? 🌙",
+      "morning": "좋은 아침 ☀️",
+      "afternoon": "좋은 오후 🌤️",
+      "evening": "좋은 저녁 🌇"
+    },
+    "title": "나의 식물 선반",
+    "moodEmpty": "첫 식물을 추가하면 물 줄 날을 기억해 드려요.",
+    "moodHappy": "모두 행복하고 촉촉해요 🌿",
+    "moodDue_other": "식물 {{count}}개가 물을 기다려요",
+    "dueTitle": "오늘 물 주기",
+    "late_other": "{{count}}일 지남",
+    "today": "오늘",
+    "tomorrow": "내일",
+    "inDays_other": "{{count}}일 후",
+    "watered": "{{name}}이(가) 고마워해요! 💧",
+    "waterLabel": "{{name}} 물 주기",
+    "water": "물 주기",
+    "shelf": "선반",
+    "count_other": "{{count}}개",
+    "emptyTitle": "선반이 비어 있어요",
+    "emptyHint": "식물 도감에서 하나 골라 시작해요.",
+    "soilTip": "팁: 흙에 손가락을 넣어 보세요. 위쪽 몇 cm가 아직 촉촉하면 하루이틀 더 기다려요.",
+    "add": "식물 추가"
+  },
+  "library": {
+    "title": "식물 도감",
+    "hint": "식물을 눌러 관리법을 보고 선반에 추가하세요.",
+    "search": "식물 검색",
+    "filters": {
+      "all": "전체",
+      "easy": "🌱 키우기 쉬움",
+      "petSafe": "🐾 반려동물 안전",
+      "lowLight": "🌥️ 빛이 적어도 OK",
+      "herbs": "🌿 허브"
+    },
+    "every_other": "{{count}}일마다",
+    "toxicShort": "반려동물에 유독",
+    "petSafeShort": "반려동물 안전",
+    "empty": "맞는 식물이 없어요."
+  },
+  "care": {
+    "light": "빛",
+    "humidity": "습도",
+    "difficulty": "난이도",
+    "water": "물 주기",
+    "lights": {
+      "low": "빛이 적어도 괜찮아요",
+      "medium": "밝은 간접광",
+      "bright": "밝은 빛 많이",
+      "sun": "직사광선"
+    },
+    "humidities": {
+      "dry": "건조한 걸 좋아해요",
+      "normal": "보통",
+      "humid": "습한 걸 좋아해요"
+    },
+    "difficulties": {
+      "easy": "쉬움",
+      "medium": "조금 신경 쓰기",
+      "tricky": "약간 까다로움"
+    },
+    "toxicTitle": "반려동물과 떨어뜨려요",
+    "toxicHint": "ASPCA가 고양이나 개에게 유독하다고 분류한 식물이에요. 반려동물과 아이 손이 닿지 않게 두세요.",
+    "petSafeTitle": "반려동물 안전",
+    "petSafeHint": "ASPCA가 고양이와 개에게 무독하다고 분류했어요. 그래도 많이 먹으면 배탈이 날 수 있어요."
+  },
+  "add": {
+    "added": "{{name}}을(를) 선반에 올렸어요 🌱",
+    "save": "선반에 추가",
+    "name": "애칭 (선택)",
+    "pot": "화분 색",
+    "room": "장소",
+    "lastWatered": "마지막 물 준 날",
+    "daysAgo_other": "{{count}}일 전",
+    "every": "물 주기 간격"
+  },
+  "pots": {
+    "clay": "테라코타",
+    "sky": "하늘색",
+    "sun": "해바라기색",
+    "cream": "크림",
+    "sage": "세이지 그린",
+    "blush": "연분홍"
+  },
+  "rooms": {
+    "living": "거실",
+    "bedroom": "침실",
+    "kitchen": "주방",
+    "balcony": "베란다",
+    "office": "사무실",
+    "bathroom": "욕실"
+  },
+  "plant": {
+    "missing": "식물을 찾을 수 없어요",
+    "fed": "영양제 줬어요 🌼",
+    "snoozed_other": "알겠어요, {{count}}일 뒤에 다시 알려 드릴게요",
+    "removeConfirm": "{{name}}을(를) 삭제할까요?",
+    "removeHint": "관리 기록도 함께 삭제돼요.",
+    "nextWater": "다음 물 주기",
+    "stillDamp": "흙이 아직 촉촉해요",
+    "feed": "영양제",
+    "feedDue": "영양제 줄 때예요 (봄·여름)",
+    "feedEvery_other": "봄·여름에 {{count}}일마다",
+    "feedNow": "줬어요",
+    "history": "관리 기록",
+    "kinds": {
+      "water": "물 줌",
+      "feed": "영양제 줌",
+      "mist": "분무함",
+      "snooze": "흙이 촉촉함"
+    },
+    "remove": "식물 삭제"
+  },
+  "journal": {
+    "title": "관리 일지",
+    "streak_other": "일 연속 관리",
+    "waterings": "물 준 횟수",
+    "plants": "식물",
+    "chart": "최근 14일 관리",
+    "history": "최근 관리",
+    "empty": "물 주기와 영양제 기록이 여기에 표시돼요.",
+    "removedPlant": "삭제된 식물"
+  },
+  "species": {
+    "snakePlant": "산세베리아",
+    "pothos": "스킨답서스",
+    "zzPlant": "금전수",
+    "peaceLily": "스파티필름",
+    "monstera": "몬스테라",
+    "philodendron": "필로덴드론",
+    "moneyPlant": "마블 스킨답서스",
+    "aglaonema": "아글라오네마",
+    "dieffenbachia": "디펜바키아",
+    "dracaena": "드라세나",
+    "luckyBamboo": "개운죽",
+    "spiderPlant": "접란",
+    "parlorPalm": "테이블야자",
+    "arecaPalm": "아레카야자",
+    "bostonFern": "보스턴고사리",
+    "calathea": "칼라테아",
+    "fittonia": "피토니아",
+    "fiddleLeaf": "떡갈고무나무",
+    "rubberPlant": "고무나무",
+    "moneyTree": "파키라",
+    "englishIvy": "아이비",
+    "stringOfPearls": "녹영",
+    "echeveria": "에케베리아",
+    "haworthia": "하월시아",
+    "jadePlant": "염좌",
+    "aloe": "알로에",
+    "cactus": "선인장",
+    "christmasCactus": "게발선인장",
+    "orchid": "호접란",
+    "miniRose": "미니장미",
+    "jasmine": "자스민",
+    "basil": "바질",
+    "mint": "민트",
+    "rosemary": "로즈마리"
   }
 }

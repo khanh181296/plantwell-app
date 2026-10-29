@@ -8,20 +8,20 @@ import { Pressable, View } from 'react-native'
 import { dialog, toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Confetti } from '@/components/motion'
-import { Button, Chip, Icon, Text } from '@/components/ui'
+import { Button, Icon, Text } from '@/components/ui'
 import {
   CareFacts,
   type CareKind,
+  CUSTOM,
   daysUntilWater,
   feedDue,
+  look,
   PlantArt,
   SNOOZE_DAYS,
-  SPECIES,
   thirst,
   useDueLabel,
   useGardenNames,
   useGardenStore,
-  WATER_CHOICES,
   WaterGauge,
   waterLevel,
 } from '@/features/garden'
@@ -50,7 +50,7 @@ export default function PlantScreen() {
     )
   }
 
-  const info = SPECIES[plant.species]
+  const art = look(plant.species, plant.shape)
   const left = daysUntilWater(plant, today)
   const history = log
     .filter((care) => care.plant === plant.id)
@@ -100,14 +100,7 @@ export default function PlantScreen() {
     >
       <View className="items-center overflow-hidden rounded-3xl bg-sky/20 py-4">
         {burst > 0 && <Confetti burstKey={String(burst)} emojis={['💧', '💦', '✨', '🌱']} />}
-        <PlantArt
-          shape={info.shape}
-          leaf={info.leaf}
-          accent={'accent' in info ? info.accent : undefined}
-          pot={plant.pot}
-          state={thirst(plant, today)}
-          size={170}
-        />
+        <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={170} />
       </View>
 
       <View className="gap-2 rounded-3xl bg-water/10 p-4">
@@ -162,21 +155,14 @@ export default function PlantScreen() {
         </View>
       )}
 
-      <View className="gap-2">
-        <Text variant="label">{t('add.every')}</Text>
-        <View className="flex-row flex-wrap gap-2">
-          {WATER_CHOICES.map((value) => (
-            <Chip
-              key={value}
-              label={t('library.every', { count: value })}
-              selected={plant.waterEvery === value}
-              onPress={() => useGardenStore.getState().update(plant.id, { waterEvery: value })}
-            />
-          ))}
-        </View>
-      </View>
+      <Button
+        label={`✏️ ${t('plant.edit')}`}
+        variant="secondary"
+        onPress={() => router.push({ pathname: '/add', params: { id: plant.id } })}
+        testID="edit-plant"
+      />
 
-      <CareFacts speciesKey={plant.species} />
+      {plant.species !== CUSTOM && <CareFacts speciesKey={plant.species} />}
 
       {history.length > 0 && (
         <View className="gap-2">

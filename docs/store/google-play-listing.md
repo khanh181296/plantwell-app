@@ -28,7 +28,7 @@ Use it as a plant watering reminder, houseplant care guide, plant care tracker, 
 • Plant food reminders in spring and summer
 
 📚 PLANT LIBRARY
-• 34 popular houseplants: monstera, pothos, snake plant, peace lily, succulents, orchids, herbs and more
+• 75 popular houseplants: monstera, pothos, snake plant, peace lily, succulents, orchids, herbs and more
 • Light, humidity, difficulty and watering for each
 • 🐾 Pet-safe or toxic to cats and dogs, based on the ASPCA lists
 
@@ -67,7 +67,7 @@ Dùng như ứng dụng nhắc tưới cây, cẩm nang chăm cây cảnh trong 
 • Nhắc bón phân vào mùa xuân và hè
 
 📚 THƯ VIỆN CÂY
-• 34 loại cây phổ biến: trầu bà, lưỡi hổ, kim tiền, lan ý, sen đá, lan hồ điệp, rau thơm…
+• 75 loại cây phổ biến: trầu bà, lưỡi hổ, kim tiền, lan ý, sen đá, lan hồ điệp, rau thơm…
 • Ánh sáng, độ ẩm, độ khó và lịch tưới cho từng loại
 • 🐾 An toàn hay độc với chó mèo, theo danh sách của ASPCA
 
@@ -106,7 +106,7 @@ No vuelvas a olvidarte de regar. Plantwell guarda un estante alegre con tus plan
 • Avisos de abono en primavera y verano
 
 📚 BIBLIOTECA DE PLANTAS
-• 34 plantas populares: monstera, potus, lengua de suegra, espatifilo, suculentas, orquídeas, aromáticas y más
+• 75 plantas populares: monstera, potus, lengua de suegra, espatifilo, suculentas, orquídeas, aromáticas y más
 • Luz, humedad, dificultad y riego de cada una
 • 🐾 Segura o tóxica para gatos y perros, según las listas de la ASPCA
 
@@ -145,7 +145,7 @@ Los intervalos de riego son orientativos; revisa siempre la tierra. Si una masco
 • 봄·여름 영양제 알림
 
 📚 식물 도감
-• 몬스테라, 스킨답서스, 산세베리아, 스파티필름, 다육이, 호접란, 허브 등 34종
+• 몬스테라, 스킨답서스, 산세베리아, 스파티필름, 다육이, 호접란, 허브 등 75종
 • 식물별 빛, 습도, 난이도, 물 주기
 • 🐾 ASPCA 목록 기준 반려동물 안전·유독 표시
 
@@ -184,7 +184,7 @@ Los intervalos de riego son orientativos; revisa siempre la tierra. Si una masco
 • 春・夏は肥料のお知らせも
 
 📚 植物図鑑
-• モンステラ、ポトス、サンスベリア、スパティフィラム、多肉植物、コチョウラン、ハーブなど34種
+• モンステラ、ポトス、サンスベリア、スパティフィラム、多肉植物、コチョウラン、ハーブなど75種
 • 日当たり・湿度・育てやすさ・水やりを1つずつ
 • 🐾 ASPCAのリストにもとづくペットへの安全性
 
@@ -223,7 +223,7 @@ Los intervalos de riego son orientativos; revisa siempre la tierra. Si una masco
 • 春夏提醒施肥
 
 📚 植物图鉴
-• 34 种常见绿植：龟背竹、绿萝、虎尾兰、白掌、多肉、蝴蝶兰、香草等
+• 75 种常见绿植：龟背竹、绿萝、虎尾兰、白掌、多肉、蝴蝶兰、香草等
 • 每种的光照、湿度、难度和浇水频率
 • 🐾 根据 ASPCA 名单标注对猫狗安全或有毒
 

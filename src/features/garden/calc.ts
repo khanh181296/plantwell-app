@@ -1,10 +1,12 @@
 import { localDateKey } from '@/lib/utils'
 
-import type { Pot, SpeciesKey } from './species'
+import type { PlantKind, Pot, Shape } from './species'
 
 export type Plant = {
   id: string
-  species: SpeciesKey
+  species: PlantKind
+  /** The look picked for a plant the library does not know */
+  shape?: Shape
   name: string
   room?: string
   pot: Pot

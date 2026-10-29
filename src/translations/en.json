@@ -242,7 +242,11 @@
     "every_other": "Every {{count}} days",
     "toxicShort": "Toxic to pets",
     "petSafeShort": "Pet-safe",
-    "empty": "No plants match."
+    "empty": "No plants match.",
+    "customTitle": "Not in the list?",
+    "customHint": "Add any plant: give it a name, pick a look and a watering schedule.",
+    "count_one": "{{count}} plant",
+    "count_other": "{{count}} plants"
   },
   "care": {
     "light": "Light",
@@ -279,7 +283,14 @@
     "lastWatered": "Last watered",
     "daysAgo_one": "{{count}} day ago",
     "daysAgo_other": "{{count}} days ago",
-    "every": "Water every"
+    "every": "Water every",
+    "nameRequired": "Give your plant a name",
+    "saved": "Saved",
+    "titleEdit": "Edit plant",
+    "saveEdit": "Save changes",
+    "nameCustom": "Plant name",
+    "nameCustomPlaceholder": "e.g. Grandma’s orchid",
+    "shape": "Looks like"
   },
   "pots": {
     "clay": "Terracotta",
@@ -318,7 +329,8 @@
       "mist": "Misted",
       "snooze": "Soil still damp"
     },
-    "remove": "Remove plant"
+    "remove": "Remove plant",
+    "edit": "Edit name, pot, room or watering"
   },
   "journal": {
     "title": "Care journal",
@@ -330,6 +342,19 @@
     "history": "Recent care",
     "empty": "Watering and feeding you log will show up here.",
     "removedPlant": "Removed plant"
+  },
+  "shapes": {
+    "monstera": "Big split leaves",
+    "blades": "Tall leaves",
+    "rosette": "Rosette",
+    "cactus": "Cactus",
+    "trailing": "Trailing",
+    "fern": "Fern",
+    "palm": "Palm",
+    "flower": "Flowering",
+    "herb": "Bushy",
+    "tree": "Small tree",
+    "bamboo": "Canes"
   },
   "species": {
     "snakePlant": "Snake plant",
@@ -365,6 +390,48 @@
     "jasmine": "Jasmine",
     "basil": "Basil",
     "mint": "Mint",
-    "rosemary": "Rosemary"
+    "rosemary": "Rosemary",
+    "croton": "Croton",
+    "anthurium": "Anthurium",
+    "clivia": "Clivia",
+    "schefflera": "Umbrella tree",
+    "sagoPalm": "Sago palm",
+    "birdsNestFern": "Bird's nest fern",
+    "kalanchoe": "Kalanchoe",
+    "petunia": "Petunia",
+    "portulaca": "Moss rose",
+    "begonia": "Begonia",
+    "geranium": "Geranium",
+    "chrysanthemum": "Chrysanthemum",
+    "africanViolet": "African violet",
+    "dendrobium": "Dendrobium orchid",
+    "crownOfThorns": "Crown of thorns",
+    "desertRose": "Desert rose",
+    "lemongrass": "Lemongrass",
+    "coriander": "Coriander",
+    "parsley": "Parsley",
+    "thyme": "Thyme",
+    "lavender": "Lavender",
+    "pilea": "Chinese money plant",
+    "peperomia": "Peperomia",
+    "weepingFig": "Weeping fig",
+    "chineseBanyan": "Ficus bonsai",
+    "yucca": "Yucca",
+    "ponytailPalm": "Ponytail palm",
+    "kentiaPalm": "Kentia palm",
+    "ladyPalm": "Lady palm",
+    "alocasia": "Alocasia",
+    "caladium": "Caladium",
+    "prayerPlant": "Prayer plant",
+    "syngonium": "Arrowhead plant",
+    "monsteraAdansonii": "Monstera adansonii",
+    "hoya": "Hoya",
+    "tradescantia": "Wandering dude",
+    "stringOfHearts": "String of hearts",
+    "burrosTail": "Burro's tail",
+    "maidenhairFern": "Maidenhair fern",
+    "asparagusFern": "Asparagus fern",
+    "moonCactus": "Moon cactus",
+    "custom": "My plant"
   }
 }

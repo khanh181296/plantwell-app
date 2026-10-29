@@ -235,7 +235,10 @@
     "every_other": "{{count}}일마다",
     "toxicShort": "반려동물에 유독",
     "petSafeShort": "반려동물 안전",
-    "empty": "맞는 식물이 없어요."
+    "empty": "맞는 식물이 없어요.",
+    "customTitle": "목록에 없나요?",
+    "customHint": "어떤 식물이든 추가해요. 이름, 모양, 물 주기를 정하세요.",
+    "count_other": "{{count}}종"
   },
   "care": {
     "light": "빛",
@@ -271,7 +274,14 @@
     "room": "장소",
     "lastWatered": "마지막 물 준 날",
     "daysAgo_other": "{{count}}일 전",
-    "every": "물 주기 간격"
+    "every": "물 주기 간격",
+    "nameRequired": "식물 이름을 정해 주세요",
+    "saved": "저장했어요",
+    "titleEdit": "식물 수정",
+    "saveEdit": "변경 저장",
+    "nameCustom": "식물 이름",
+    "nameCustomPlaceholder": "예: 할머니의 난초",
+    "shape": "모양"
   },
   "pots": {
     "clay": "테라코타",
@@ -308,7 +318,8 @@
       "mist": "분무함",
       "snooze": "흙이 촉촉함"
     },
-    "remove": "식물 삭제"
+    "remove": "식물 삭제",
+    "edit": "이름, 화분, 장소, 물 주기 수정"
   },
   "journal": {
     "title": "관리 일지",
@@ -319,6 +330,19 @@
     "history": "최근 관리",
     "empty": "물 주기와 영양제 기록이 여기에 표시돼요.",
     "removedPlant": "삭제된 식물"
+  },
+  "shapes": {
+    "monstera": "큰 갈라진 잎",
+    "blades": "길게 선 잎",
+    "rosette": "로제트",
+    "cactus": "선인장",
+    "trailing": "늘어지는 덩굴",
+    "fern": "고사리",
+    "palm": "야자",
+    "flower": "꽃",
+    "herb": "덤불",
+    "tree": "작은 나무",
+    "bamboo": "줄기형"
   },
   "species": {
     "snakePlant": "산세베리아",
@@ -354,6 +378,48 @@
     "jasmine": "자스민",
     "basil": "바질",
     "mint": "민트",
-    "rosemary": "로즈마리"
+    "rosemary": "로즈마리",
+    "croton": "크로톤",
+    "anthurium": "안스리움",
+    "clivia": "군자란",
+    "schefflera": "홍콩야자",
+    "sagoPalm": "소철",
+    "birdsNestFern": "아비스",
+    "kalanchoe": "칼랑코에",
+    "petunia": "페튜니아",
+    "portulaca": "채송화",
+    "begonia": "베고니아",
+    "geranium": "제라늄",
+    "chrysanthemum": "국화",
+    "africanViolet": "아프리칸 바이올렛",
+    "dendrobium": "덴드로비움",
+    "crownOfThorns": "꽃기린",
+    "desertRose": "아데니움",
+    "lemongrass": "레몬그라스",
+    "coriander": "고수",
+    "parsley": "파슬리",
+    "thyme": "타임",
+    "lavender": "라벤더",
+    "pilea": "필레아 페페",
+    "peperomia": "페페로미아",
+    "weepingFig": "벤자민고무나무",
+    "chineseBanyan": "인삼벤자민",
+    "yucca": "유카",
+    "ponytailPalm": "덕구리난",
+    "kentiaPalm": "켄차야자",
+    "ladyPalm": "관음죽",
+    "alocasia": "알로카시아",
+    "caladium": "칼라디움",
+    "prayerPlant": "마란타",
+    "syngonium": "싱고니움",
+    "monsteraAdansonii": "아단소니",
+    "hoya": "호야",
+    "tradescantia": "트라데스칸티아",
+    "stringOfHearts": "러브체인",
+    "burrosTail": "청옥",
+    "maidenhairFern": "아디안텀",
+    "asparagusFern": "아스파라거스 고사리",
+    "moonCactus": "비모란",
+    "custom": "나의 식물"
   }
 }

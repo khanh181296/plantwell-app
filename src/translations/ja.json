@@ -235,7 +235,10 @@
     "every_other": "{{count}}日ごと",
     "toxicShort": "ペットに有毒",
     "petSafeShort": "ペットに安全",
-    "empty": "該当する植物がありません。"
+    "empty": "該当する植物がありません。",
+    "customTitle": "リストにない？",
+    "customHint": "どんな植物でも追加できます。名前、見た目、水やりを決めましょう。",
+    "count_other": "{{count}}種類"
   },
   "care": {
     "light": "日当たり",
@@ -271,7 +274,14 @@
     "room": "置き場所",
     "lastWatered": "最後の水やり",
     "daysAgo_other": "{{count}}日前",
-    "every": "水やりの間隔"
+    "every": "水やりの間隔",
+    "nameRequired": "植物に名前をつけてください",
+    "saved": "保存しました",
+    "titleEdit": "植物を編集",
+    "saveEdit": "変更を保存",
+    "nameCustom": "植物の名前",
+    "nameCustomPlaceholder": "例：おばあちゃんの蘭",
+    "shape": "見た目"
   },
   "pots": {
     "clay": "テラコッタ",
@@ -308,7 +318,8 @@
       "mist": "葉水",
       "snooze": "土が湿っていた"
     },
-    "remove": "植物を削除"
+    "remove": "植物を削除",
+    "edit": "名前・鉢・置き場所・水やりを編集"
   },
   "journal": {
     "title": "お世話日記",
@@ -319,6 +330,19 @@
     "history": "最近のお世話",
     "empty": "水やりや肥料の記録がここに表示されます。",
     "removedPlant": "削除した植物"
+  },
+  "shapes": {
+    "monstera": "大きな切れ込み葉",
+    "blades": "立ち葉",
+    "rosette": "ロゼット",
+    "cactus": "サボテン",
+    "trailing": "垂れ下がり",
+    "fern": "シダ",
+    "palm": "ヤシ",
+    "flower": "花もの",
+    "herb": "こんもり",
+    "tree": "小さな木",
+    "bamboo": "茎もの"
   },
   "species": {
     "snakePlant": "サンスベリア",
@@ -354,6 +378,48 @@
     "jasmine": "ジャスミン",
     "basil": "バジル",
     "mint": "ミント",
-    "rosemary": "ローズマリー"
+    "rosemary": "ローズマリー",
+    "croton": "クロトン",
+    "anthurium": "アンスリウム",
+    "clivia": "クンシラン",
+    "schefflera": "シェフレラ",
+    "sagoPalm": "ソテツ",
+    "birdsNestFern": "アビス",
+    "kalanchoe": "カランコエ",
+    "petunia": "ペチュニア",
+    "portulaca": "ポーチュラカ",
+    "begonia": "ベゴニア",
+    "geranium": "ゼラニウム",
+    "chrysanthemum": "キク",
+    "africanViolet": "セントポーリア",
+    "dendrobium": "デンドロビウム",
+    "crownOfThorns": "ハナキリン",
+    "desertRose": "アデニウム",
+    "lemongrass": "レモングラス",
+    "coriander": "パクチー",
+    "parsley": "パセリ",
+    "thyme": "タイム",
+    "lavender": "ラベンダー",
+    "pilea": "ピレア・ペペロミオイデス",
+    "peperomia": "ペペロミア",
+    "weepingFig": "ベンジャミン",
+    "chineseBanyan": "ガジュマル",
+    "yucca": "ユッカ",
+    "ponytailPalm": "トックリラン",
+    "kentiaPalm": "ケンチャヤシ",
+    "ladyPalm": "カンノンチク",
+    "alocasia": "アロカシア",
+    "caladium": "カラジウム",
+    "prayerPlant": "マランタ",
+    "syngonium": "シンゴニウム",
+    "monsteraAdansonii": "マドカズラ",
+    "hoya": "ホヤ",
+    "tradescantia": "トラデスカンチア",
+    "stringOfHearts": "ハートカズラ",
+    "burrosTail": "玉つづり",
+    "maidenhairFern": "アジアンタム",
+    "asparagusFern": "アスパラガス・スプレンゲリ",
+    "moonCactus": "緋牡丹",
+    "custom": "わたしの植物"
   }
 }

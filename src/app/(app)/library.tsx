@@ -5,7 +5,9 @@ import { Pressable, ScrollView, View } from 'react-native'
 
 import { Chip, Input, Screen, Text } from '@/components/ui'
 import {
+  CUSTOM,
   LIGHT_EMOJI,
+  look,
   PlantArt,
   SPECIES,
   SPECIES_KEYS,
@@ -67,6 +69,23 @@ export default function LibraryScreen() {
           ))}
         </ScrollView>
       )}
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => router.push({ pathname: '/add', params: { species: CUSTOM } })}
+        testID="species-custom"
+        className="flex-row items-center gap-3 rounded-3xl border-2 border-dashed border-clay/60 bg-clay/10 p-3 active:opacity-80"
+      >
+        <PlantArt {...look(CUSTOM, 'herb')} pot="cream" size={64} />
+        <View className="flex-1">
+          <Text variant="label">➕ {t('library.customTitle')}</Text>
+          <Text variant="caption" tone="muted">
+            {t('library.customHint')}
+          </Text>
+        </View>
+      </Pressable>
+      <Text variant="caption" tone="muted">
+        {t('library.count', { count: shown.length })}
+      </Text>
       <View className="flex-row flex-wrap justify-between gap-y-3">
         {shown.map((key, index) => {
           const info = SPECIES[key]

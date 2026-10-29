@@ -242,7 +242,11 @@
     "every_other": "Cada {{count}} días",
     "toxicShort": "Tóxica para mascotas",
     "petSafeShort": "Segura para mascotas",
-    "empty": "Ninguna planta coincide."
+    "empty": "Ninguna planta coincide.",
+    "customTitle": "¿No está en la lista?",
+    "customHint": "Añade cualquier planta: ponle nombre, elige su aspecto y su riego.",
+    "count_one": "{{count}} planta",
+    "count_other": "{{count}} plantas"
   },
   "care": {
     "light": "Luz",
@@ -279,7 +283,14 @@
     "lastWatered": "Último riego",
     "daysAgo_one": "Hace {{count}} día",
     "daysAgo_other": "Hace {{count}} días",
-    "every": "Regar cada"
+    "every": "Regar cada",
+    "nameRequired": "Ponle un nombre a tu planta",
+    "saved": "Guardado",
+    "titleEdit": "Editar planta",
+    "saveEdit": "Guardar cambios",
+    "nameCustom": "Nombre de la planta",
+    "nameCustomPlaceholder": "p. ej. La orquídea de la abuela",
+    "shape": "Aspecto"
   },
   "pots": {
     "clay": "Terracota",
@@ -318,7 +329,8 @@
       "mist": "Pulverizada",
       "snooze": "Tierra aún húmeda"
     },
-    "remove": "Quitar planta"
+    "remove": "Quitar planta",
+    "edit": "Editar nombre, maceta, habitación o riego"
   },
   "journal": {
     "title": "Diario de cuidados",
@@ -330,6 +342,19 @@
     "history": "Cuidados recientes",
     "empty": "Aquí aparecerán los riegos y abonados que anotes.",
     "removedPlant": "Planta eliminada"
+  },
+  "shapes": {
+    "monstera": "Hojas grandes partidas",
+    "blades": "Hojas altas",
+    "rosette": "Roseta",
+    "cactus": "Cactus",
+    "trailing": "Colgante",
+    "fern": "Helecho",
+    "palm": "Palmera",
+    "flower": "Con flores",
+    "herb": "Mata",
+    "tree": "Arbolito",
+    "bamboo": "Cañas"
   },
   "species": {
     "snakePlant": "Lengua de suegra",
@@ -365,6 +390,48 @@
     "jasmine": "Jazmín",
     "basil": "Albahaca",
     "mint": "Menta",
-    "rosemary": "Romero"
+    "rosemary": "Romero",
+    "croton": "Crotón",
+    "anthurium": "Anturio",
+    "clivia": "Clivia",
+    "schefflera": "Cheflera",
+    "sagoPalm": "Cica",
+    "birdsNestFern": "Helecho nido de ave",
+    "kalanchoe": "Kalanchoe",
+    "petunia": "Petunia",
+    "portulaca": "Verdolaga",
+    "begonia": "Begonia",
+    "geranium": "Geranio",
+    "chrysanthemum": "Crisantemo",
+    "africanViolet": "Violeta africana",
+    "dendrobium": "Orquídea dendrobium",
+    "crownOfThorns": "Corona de Cristo",
+    "desertRose": "Rosa del desierto",
+    "lemongrass": "Hierba limón",
+    "coriander": "Cilantro",
+    "parsley": "Perejil",
+    "thyme": "Tomillo",
+    "lavender": "Lavanda",
+    "pilea": "Pilea",
+    "peperomia": "Peperomia",
+    "weepingFig": "Ficus benjamina",
+    "chineseBanyan": "Ficus bonsái",
+    "yucca": "Yuca",
+    "ponytailPalm": "Pata de elefante",
+    "kentiaPalm": "Kentia",
+    "ladyPalm": "Palmera rapis",
+    "alocasia": "Alocasia",
+    "caladium": "Caladio",
+    "prayerPlant": "Maranta",
+    "syngonium": "Singonio",
+    "monsteraAdansonii": "Monstera adansonii",
+    "hoya": "Flor de cera",
+    "tradescantia": "Tradescantia",
+    "stringOfHearts": "Collar de corazones",
+    "burrosTail": "Cola de burro",
+    "maidenhairFern": "Culantrillo",
+    "asparagusFern": "Esparraguera",
+    "moonCactus": "Cactus luna",
+    "custom": "Mi planta"
   }
 }

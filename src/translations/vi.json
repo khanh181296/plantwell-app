@@ -236,7 +236,10 @@
     "every_other": "{{count}} ngày/lần",
     "toxicShort": "Độc với thú cưng",
     "petSafeShort": "An toàn cho thú cưng",
-    "empty": "Không có cây nào phù hợp."
+    "empty": "Không có cây nào phù hợp.",
+    "customTitle": "Không có trong danh sách?",
+    "customHint": "Thêm cây bất kỳ: đặt tên, chọn kiểu dáng và lịch tưới.",
+    "count_other": "{{count}} cây"
   },
   "care": {
     "light": "Ánh sáng",
@@ -272,7 +275,14 @@
     "room": "Đặt ở đâu",
     "lastWatered": "Lần tưới gần nhất",
     "daysAgo_other": "{{count}} ngày trước",
-    "every": "Tưới mỗi"
+    "every": "Tưới mỗi",
+    "nameRequired": "Hãy đặt tên cho cây",
+    "saved": "Đã lưu",
+    "titleEdit": "Sửa cây",
+    "saveEdit": "Lưu thay đổi",
+    "nameCustom": "Tên cây",
+    "nameCustomPlaceholder": "VD: Lan của bà",
+    "shape": "Kiểu dáng"
   },
   "pots": {
     "clay": "Đất nung",
@@ -309,7 +319,8 @@
       "mist": "Đã phun sương",
       "snooze": "Đất còn ẩm"
     },
-    "remove": "Xoá cây"
+    "remove": "Xoá cây",
+    "edit": "Sửa tên, chậu, phòng hoặc lịch tưới"
   },
   "journal": {
     "title": "Nhật ký chăm cây",
@@ -320,6 +331,19 @@
     "history": "Chăm sóc gần đây",
     "empty": "Những lần tưới và bón phân sẽ hiện ở đây.",
     "removedPlant": "Cây đã xoá"
+  },
+  "shapes": {
+    "monstera": "Lá to xẻ thùy",
+    "blades": "Lá dài đứng",
+    "rosette": "Hoa thị",
+    "cactus": "Xương rồng",
+    "trailing": "Dây rủ",
+    "fern": "Dương xỉ",
+    "palm": "Dạng cau",
+    "flower": "Có hoa",
+    "herb": "Bụi nhỏ",
+    "tree": "Cây thân gỗ",
+    "bamboo": "Dạng thân trúc"
   },
   "species": {
     "snakePlant": "Lưỡi hổ",
@@ -355,6 +379,48 @@
     "jasmine": "Hoa nhài",
     "basil": "Húng quế",
     "mint": "Bạc hà",
-    "rosemary": "Hương thảo"
+    "rosemary": "Hương thảo",
+    "croton": "Cô tòng",
+    "anthurium": "Hồng môn",
+    "clivia": "Lan quân tử",
+    "schefflera": "Ngũ gia bì",
+    "sagoPalm": "Vạn tuế",
+    "birdsNestFern": "Dương xỉ tổ chim",
+    "kalanchoe": "Sống đời",
+    "petunia": "Dạ yến thảo",
+    "portulaca": "Hoa mười giờ",
+    "begonia": "Thu hải đường",
+    "geranium": "Phong lữ thảo",
+    "chrysanthemum": "Cúc",
+    "africanViolet": "Violet châu Phi",
+    "dendrobium": "Lan dendro",
+    "crownOfThorns": "Xương rồng bát tiên",
+    "desertRose": "Sứ Thái",
+    "lemongrass": "Sả",
+    "coriander": "Rau mùi (ngò)",
+    "parsley": "Mùi tây",
+    "thyme": "Cỏ xạ hương",
+    "lavender": "Oải hương",
+    "pilea": "Đồng tiền Trung Hoa",
+    "peperomia": "Cẩm thạch (peperomia)",
+    "weepingFig": "Si cảnh (Benjamina)",
+    "chineseBanyan": "Sanh, si bonsai",
+    "yucca": "Ngọc giá",
+    "ponytailPalm": "Cây chai rượu",
+    "kentiaPalm": "Cau Kentia",
+    "ladyPalm": "Mật cật (cau lá chẻ)",
+    "alocasia": "Môn Ý (tai voi)",
+    "caladium": "Môn kiểng",
+    "prayerPlant": "Đuôi công (Maranta)",
+    "syngonium": "Trầu bà chân vịt",
+    "monsteraAdansonii": "Trầu bà lá lỗ",
+    "hoya": "Cẩm cù",
+    "tradescantia": "Thài lài tía",
+    "stringOfHearts": "Dây tim",
+    "burrosTail": "Sen đá đuôi lừa",
+    "maidenhairFern": "Tóc thần vệ nữ",
+    "asparagusFern": "Măng tây cảnh",
+    "moonCactus": "Xương rồng mặt trăng",
+    "custom": "Cây của tôi"
   }
 }

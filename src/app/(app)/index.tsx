@@ -12,10 +12,10 @@ import {
   daysUntilWater,
   dueToday,
   gardenMood,
+  look,
   type Plant,
   PlantArt,
   SkyHeader,
-  SPECIES,
   thirst,
   useDueLabel,
   useGardenNames,
@@ -88,20 +88,13 @@ export default function ShelfScreen() {
               contentContainerClassName="gap-3"
             >
               {due.map((plant) => {
-                const info = SPECIES[plant.species]
+                const art = look(plant.species, plant.shape)
                 return (
                   <View
                     key={plant.id}
                     className="w-36 items-center gap-2 rounded-3xl bg-water/10 p-3"
                   >
-                    <PlantArt
-                      shape={info.shape}
-                      leaf={info.leaf}
-                      accent={'accent' in info ? info.accent : undefined}
-                      pot={plant.pot}
-                      state={thirst(plant, today)}
-                      size={84}
-                    />
+                    <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={84} />
                     <Text variant="label" numberOfLines={1}>
                       {names.plant(plant)}
                     </Text>
@@ -141,7 +134,7 @@ export default function ShelfScreen() {
         {plants.length ? (
           <View className="flex-row flex-wrap justify-between gap-y-1">
             {plants.map((plant, index) => {
-              const info = SPECIES[plant.species]
+              const art = look(plant.species, plant.shape)
               const left = daysUntilWater(plant, today)
               return (
                 <View key={plant.id} className="w-[48.5%]">
@@ -152,14 +145,7 @@ export default function ShelfScreen() {
                     className={`items-center gap-1 rounded-t-3xl px-3 pb-2 pt-3 active:opacity-80 ${TINTS[index % TINTS.length]}`}
                   >
                     <View className="items-center justify-center">
-                      <PlantArt
-                        shape={info.shape}
-                        leaf={info.leaf}
-                        accent={'accent' in info ? info.accent : undefined}
-                        pot={plant.pot}
-                        state={thirst(plant, today)}
-                        size={110}
-                      />
+                      <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={110} />
                       {splash?.id === plant.id && (
                         <EmojiPop emoji="💧" popKey={String(splash.key)} size={42} />
                       )}

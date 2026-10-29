@@ -220,7 +220,8 @@
     "emptyTitle": "Kệ cây còn trống",
     "emptyHint": "Chọn một cây trong thư viện để bắt đầu.",
     "soilTip": "Mẹo: ấn ngón tay vào đất. Nếu vài phân trên cùng còn ẩm, hãy đợi thêm một hai ngày.",
-    "add": "Thêm cây"
+    "add": "Thêm cây",
+    "wateredShort": "Đã tưới"
   },
   "library": {
     "title": "Thư viện cây",

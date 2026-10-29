@@ -219,7 +219,8 @@
     "emptyTitle": "植物架还是空的",
     "emptyHint": "从图鉴里选一盆植物开始吧。",
     "soilTip": "小贴士：把手指插进土里，如果表面几厘米还湿，就再等一两天。",
-    "add": "添加植物"
+    "add": "添加植物",
+    "wateredShort": "已浇水"
   },
   "library": {
     "title": "植物图鉴",

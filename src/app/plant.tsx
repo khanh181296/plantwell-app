@@ -7,7 +7,6 @@ import { Pressable, View } from 'react-native'
 
 import { dialog, toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
-import { Confetti } from '@/components/motion'
 import { Button, Icon, Text } from '@/components/ui'
 import {
   CareFacts,
@@ -99,8 +98,13 @@ export default function PlantScreen() {
       subtitle={[names.species(plant.species), plant.room].filter(Boolean).join(' · ')}
     >
       <View className="items-center overflow-hidden rounded-3xl bg-sky/20 py-4">
-        {burst > 0 && <Confetti burstKey={String(burst)} emojis={['💧', '💦', '✨', '🌱']} />}
-        <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={170} />
+        <PlantArt
+          {...art}
+          pot={plant.pot}
+          state={thirst(plant, today)}
+          size={170}
+          waterKey={burst}
+        />
       </View>
 
       <View className="gap-2 rounded-3xl bg-water/10 p-4">

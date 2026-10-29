@@ -2,12 +2,18 @@ import { useEffect } from 'react'
 import { View } from 'react-native'
 import Animated, {
   Easing,
+  type SharedValue,
   useAnimatedStyle,
   useSharedValue,
+  withDelay,
   withRepeat,
+  withSequence,
+  withSpring,
   withTiming,
 } from 'react-native-reanimated'
 import Svg, { Circle, Ellipse, G, Path, Rect } from 'react-native-svg'
+
+import { EmojiPop } from '@/components/motion'
 
 import type { Thirst } from '../calc'
 import { type Pot, POT_COLOR, type Shape } from '../species'
@@ -442,6 +448,65 @@ function Face({ mood }: { mood: 'happy' | 'worried' | 'sad' }) {
   )
 }
 
+/** Milliseconds from the can tipping over to the water reaching the soil */
+const POUR_MS = 320
+const FALL_MS = 420
+
+/** A watering can that slides in, tips and pours, then tidies itself away */
+function WateringCan({ pour, size }: { pour: SharedValue<number>; size: number }) {
+  const style = useAnimatedStyle(() => ({
+    opacity: Math.min(1, pour.value * 3),
+    transform: [
+      { translateX: (1 - Math.min(1, pour.value * 1.5)) * size * 0.3 },
+      { rotate: `${-38 * Math.min(1, pour.value * 1.5)}deg` },
+    ],
+  }))
+  return (
+    <Animated.View
+      pointerEvents="none"
+      style={[
+        { position: 'absolute', right: -size * 0.12, top: -size * 0.02, transformOrigin: 'left' },
+        style,
+      ]}
+    >
+      <Svg width={size * 0.5} height={size * 0.38} viewBox="0 0 60 46">
+        <Path d="M4 14 L-4 6" stroke="#8EC5E8" strokeWidth={4} strokeLinecap="round" />
+        <Path d="M10 18 L2 10 L6 6 L16 14 Z" fill="#6FAED6" />
+        <Path d="M14 12 H48 Q52 12 52 16 V38 Q52 42 48 42 H18 Q14 42 14 38 Z" fill="#8EC5E8" />
+        <Path d="M50 18 Q60 18 60 28 Q60 36 50 36" stroke="#6FAED6" strokeWidth={4} fill="none" />
+        <Path d="M20 12 Q32 2 44 12" stroke="#6FAED6" strokeWidth={4} fill="none" />
+        <Circle cx={30} cy={27} r={3} fill="#FFFFFF" opacity={0.7} />
+      </Svg>
+    </Animated.View>
+  )
+}
+
+/** One drop falling from the spout into the pot */
+function Drop({ fall, offset, size }: { fall: SharedValue<number>; offset: number; size: number }) {
+  const style = useAnimatedStyle(() => {
+    const t = Math.max(0, Math.min(1, fall.value * 1.6 - offset))
+    return {
+      opacity: t > 0 && t < 1 ? 1 : 0,
+      transform: [{ translateY: t * size * 0.45 }, { translateX: -t * size * 0.06 }],
+    }
+  })
+  return (
+    <Animated.View
+      pointerEvents="none"
+      style={[
+        { position: 'absolute', left: size * (0.56 + offset * 0.18), top: size * 0.12 },
+        style,
+      ]}
+    >
+      <Svg width={size * 0.07} height={size * 0.1} viewBox="0 0 10 14">
+        <Path d="M5 0 Q10 8 5 14 Q0 8 5 0 Z" fill="#4A9CDE" />
+      </Svg>
+    </Animated.View>
+  )
+}
+
+const DROPS = [0, 0.12, 0.24, 0.36, 0.48, 0.6] as const
+
 /**
  * A potted plant drawn from its species shape, with a face on the pot. It sways gently,
  * droops and frowns when thirsty, and smiles once watered.
@@ -453,6 +518,7 @@ export function PlantArt({
   pot,
   state = 'fine',
   size = 120,
+  waterKey = 0,
 }: {
   shape: Shape
   leaf: string
@@ -460,8 +526,31 @@ export function PlantArt({
   pot: Pot
   state?: Thirst
   size?: number
+  /** Changes each time the plant is watered, to play the watering animation */
+  waterKey?: number
 }) {
   const sway = useSharedValue(0)
+  const pour = useSharedValue(0)
+  const fall = useSharedValue(0)
+  const hop = useSharedValue(0)
+  useEffect(() => {
+    if (!waterKey) return
+    pour.value = 0
+    fall.value = 0
+    pour.value = withSequence(
+      withTiming(1, { duration: POUR_MS }),
+      withDelay(FALL_MS * 1.6, withTiming(0, { duration: 260 })),
+    )
+    fall.value = withDelay(POUR_MS * 0.7, withTiming(1, { duration: FALL_MS * 1.6 }))
+    // The plant gives a happy little hop once the water lands
+    hop.value = withDelay(
+      POUR_MS + FALL_MS,
+      withSequence(withTiming(1, { duration: 150 }), withSpring(0, { damping: 4, stiffness: 220 })),
+    )
+  }, [waterKey, pour, fall, hop])
+  const hopStyle = useAnimatedStyle(() => ({
+    transform: [{ translateY: -size * 0.1 * hop.value }, { scale: 1 + 0.06 * hop.value }],
+  }))
   const thirsty = state === 'overdue'
   useEffect(() => {
     sway.value = withRepeat(
@@ -483,24 +572,46 @@ export function PlantArt({
 
   return (
     <View style={{ width: size, height }}>
-      <Animated.View
-        style={[
-          { position: 'absolute', width: size, height, transformOrigin: 'bottom' },
-          plantStyle,
-        ]}
-      >
-        <Svg width={size} height={height} viewBox="0 0 120 140">
-          <G opacity={thirsty ? 0.82 : 1}>
-            <Body leaf={leaf} accent={accent} />
-          </G>
+      <Animated.View style={[{ position: 'absolute', width: size, height }, hopStyle]}>
+        <Animated.View
+          style={[
+            { position: 'absolute', width: size, height, transformOrigin: 'bottom' },
+            plantStyle,
+          ]}
+        >
+          <Svg width={size} height={height} viewBox="0 0 120 140">
+            <G opacity={thirsty ? 0.82 : 1}>
+              <Body leaf={leaf} accent={accent} />
+            </G>
+          </Svg>
+        </Animated.View>
+        <Svg width={size} height={height} viewBox="0 0 120 140" style={{ position: 'absolute' }}>
+          <Ellipse cx={60} cy={92} rx={30} ry={5} fill={SOIL} />
+          <Path d="M30 92 H90 L84 132 Q83 136 78 136 H42 Q37 136 36 132 Z" fill={colors.body} />
+          <Rect x={27} y={88} width={66} height={10} rx={5} fill={colors.rim} />
+          <Face mood={mood} />
         </Svg>
       </Animated.View>
-      <Svg width={size} height={height} viewBox="0 0 120 140" style={{ position: 'absolute' }}>
-        <Ellipse cx={60} cy={92} rx={30} ry={5} fill={SOIL} />
-        <Path d="M30 92 H90 L84 132 Q83 136 78 136 H42 Q37 136 36 132 Z" fill={colors.body} />
-        <Rect x={27} y={88} width={66} height={10} rx={5} fill={colors.rim} />
-        <Face mood={mood} />
-      </Svg>
+      {waterKey > 0 && (
+        <>
+          <WateringCan pour={pour} size={size} />
+          {DROPS.map((offset) => (
+            <Drop key={offset} fall={fall} offset={offset} size={size} />
+          ))}
+          <View
+            pointerEvents="none"
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              top: size * 0.05,
+              alignItems: 'center',
+            }}
+          >
+            <EmojiPop emoji="💚" popKey={String(waterKey)} size={size * 0.28} />
+          </View>
+        </>
+      )}
     </View>
   )
 }

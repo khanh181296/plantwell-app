@@ -225,7 +225,8 @@
     "emptyTitle": "Tu estante está vacío",
     "emptyHint": "Elige una planta de la biblioteca para empezar.",
     "soilTip": "Consejo: mete un dedo en la tierra. Si los primeros centímetros siguen húmedos, espera un día o dos.",
-    "add": "Añadir planta"
+    "add": "Añadir planta",
+    "wateredShort": "Regada"
   },
   "library": {
     "title": "Biblioteca de plantas",

@@ -225,7 +225,8 @@
     "emptyTitle": "Your shelf is empty",
     "emptyHint": "Pick a plant from the library to start.",
     "soilTip": "Tip: push a finger into the soil. If the top few centimetres are still damp, wait a day or two.",
-    "add": "Add plant"
+    "add": "Add plant",
+    "wateredShort": "Watered"
   },
   "library": {
     "title": "Plant library",

@@ -6,7 +6,6 @@ import { useTranslation } from 'react-i18next'
 import { Pressable, ScrollView, View } from 'react-native'
 
 import { toast } from '@/components/feedback'
-import { EmojiPop } from '@/components/motion'
 import { Icon, Screen, Text } from '@/components/ui'
 import {
   daysUntilWater,
@@ -27,6 +26,9 @@ import { analytics } from '@/lib/analytics'
 import { playEffect, useScreenMusic } from '@/lib/sound'
 import { useToday } from '@/lib/utils'
 
+/** How long a just-watered plant stays in the strip, so its animation can play */
+const WATERED_LINGER_MS = 1800
+
 /** Card tints cycled along the shelf, so the garden is never one colour */
 const TINTS = ['bg-sun/20', 'bg-sky/25', 'bg-clay/15', 'bg-leaf/20'] as const
 
@@ -37,8 +39,11 @@ export default function ShelfScreen() {
   const today = useToday()
   const plants = useGardenStore((state) => state.plants)
   useScreenMusic('greenhouse')
-  const [splash, setSplash] = useState<{ id: string; key: number } | null>(null)
+  /** Plants just watered, with the key that plays their watering animation */
+  const [watered, setWatered] = useState<Record<string, number>>({})
   const due = dueToday(plants, today)
+  // A plant just watered stays in the strip long enough to see it drink
+  const strip = [...due, ...plants.filter((plant) => watered[plant.id] && !due.includes(plant))]
   const mood = gardenMood(plants, today)
   const hour = new Date().getHours()
   const greeting = hour < 5 ? 'night' : hour < 12 ? 'morning' : hour < 18 ? 'afternoon' : 'evening'
@@ -47,7 +52,15 @@ export default function ShelfScreen() {
     useGardenStore.getState().care(plant.id, 'water')
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
     playEffect('splash')
-    setSplash((previous) => ({ id: plant.id, key: (previous?.key ?? 0) + 1 }))
+    setWatered((previous) => ({ ...previous, [plant.id]: (previous[plant.id] ?? 0) + 1 }))
+    setTimeout(
+      () =>
+        setWatered((previous) => {
+          const { [plant.id]: _done, ...rest } = previous
+          return rest
+        }),
+      WATERED_LINGER_MS,
+    )
     analytics.track({
       name: 'plant_watered',
       species: plant.species,
@@ -73,7 +86,7 @@ export default function ShelfScreen() {
           </Text>
         </SkyHeader>
 
-        {due.length > 0 && (
+        {strip.length > 0 && (
           <View className="gap-3">
             <View className="flex-row items-center justify-between">
               <Text variant="h3">💧 {t('garden.dueTitle')}</Text>
@@ -87,14 +100,21 @@ export default function ShelfScreen() {
               className="grow-0"
               contentContainerClassName="gap-3"
             >
-              {due.map((plant) => {
+              {strip.map((plant) => {
                 const art = look(plant.species, plant.shape)
+                const done = Boolean(watered[plant.id])
                 return (
                   <View
                     key={plant.id}
                     className="w-36 items-center gap-2 rounded-3xl bg-water/10 p-3"
                   >
-                    <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={84} />
+                    <PlantArt
+                      {...art}
+                      pot={plant.pot}
+                      state={thirst(plant, today)}
+                      size={84}
+                      waterKey={watered[plant.id] ?? 0}
+                    />
                     <Text variant="label" numberOfLines={1}>
                       {names.plant(plant)}
                     </Text>
@@ -109,12 +129,18 @@ export default function ShelfScreen() {
                     <Pressable
                       accessibilityRole="button"
                       accessibilityLabel={t('garden.waterLabel', { name: names.plant(plant) })}
+                      accessibilityState={{ disabled: done }}
+                      disabled={done}
                       onPress={() => water(plant)}
                       testID={`water-${plant.id}`}
-                      className="h-10 w-full flex-row items-center justify-center gap-1 rounded-full bg-water active:scale-95"
+                      className={
+                        done
+                          ? 'h-10 w-full flex-row items-center justify-center gap-1 rounded-full bg-success/80'
+                          : 'h-10 w-full flex-row items-center justify-center gap-1 rounded-full bg-water active:scale-95'
+                      }
                     >
                       <Text variant="label" className="text-white">
-                        💧 {t('garden.water')}
+                        {done ? `✓ ${t('garden.wateredShort')}` : `💧 ${t('garden.water')}`}
                       </Text>
                     </Pressable>
                   </View>
@@ -145,10 +171,13 @@ export default function ShelfScreen() {
                     className={`items-center gap-1 rounded-t-3xl px-3 pb-2 pt-3 active:opacity-80 ${TINTS[index % TINTS.length]}`}
                   >
                     <View className="items-center justify-center">
-                      <PlantArt {...art} pot={plant.pot} state={thirst(plant, today)} size={110} />
-                      {splash?.id === plant.id && (
-                        <EmojiPop emoji="💧" popKey={String(splash.key)} size={42} />
-                      )}
+                      <PlantArt
+                        {...art}
+                        pot={plant.pot}
+                        state={thirst(plant, today)}
+                        size={110}
+                        waterKey={watered[plant.id] ?? 0}
+                      />
                     </View>
                     <Text variant="label" numberOfLines={1}>
                       {names.plant(plant)}

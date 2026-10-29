@@ -17,7 +17,7 @@ type Filter = 'all' | 'easy' | 'petSafe' | 'lowLight' | 'herbs'
 
 const FILTERS: readonly Filter[] = ['all', 'easy', 'petSafe', 'lowLight', 'herbs']
 
-const TINTS = ['bg-leaf/15', 'bg-sky/20', 'bg-sun/20', 'bg-clay/12'] as const
+const TINTS = ['bg-leaf/15', 'bg-sky/20', 'bg-sun/20', 'bg-clay/15'] as const
 
 const matches = (key: SpeciesKey, filter: Filter) => {
   const info = SPECIES[key]

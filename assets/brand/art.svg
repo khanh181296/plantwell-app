@@ -1,6 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
-  <circle cx="100" cy="104" r="70" fill="#fff"/>
-  <path d="M100 52l9 26 26 9-26 9-9 26-9-26-26-9 26-9z" fill="#3E8E5E"/>
-  <path d="M138 50l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#FFC857"/>
-  <g transform="translate(100 150)"><circle cx="-11" cy="-2" r="4.5" fill="#4A2E22"/><circle cx="11" cy="-2" r="4.5" fill="#4A2E22"/><path d="M-7 6q7 7 14 0" stroke="#4A2E22" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="-19" cy="5" r="4.5" fill="#FFB3A7"/><circle cx="19" cy="5" r="4.5" fill="#FFB3A7"/></g>
+<g transform="translate(18 22) scale(0.82)">
+  <circle cx="150" cy="44" r="20" fill="#FFD66B"/>
+  <path d="M100 118 Q92 84 64 62 M100 118 Q102 76 108 42 M100 118 Q116 90 144 78" stroke="#2F6B3A" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <g transform="translate(64 62) rotate(-45) scale(2.1)"><path d="M0 0 C -9 -4 -11 -18 0 -26 C 11 -18 9 -4 0 0 Z" fill="#7BC67E"/><path d="M0 -2 V -22" stroke="#4E9B4A" stroke-width="1.6" stroke-linecap="round"/></g>
+  <g transform="translate(108 42) rotate(5) scale(2.3)"><path d="M0 0 C -9 -4 -11 -18 0 -26 C 11 -18 9 -4 0 0 Z" fill="#A6DB8F"/><path d="M0 -2 V -22" stroke="#4E9B4A" stroke-width="1.6" stroke-linecap="round"/></g>
+  <g transform="translate(144 78) rotate(55) scale(2)"><path d="M0 0 C -9 -4 -11 -18 0 -26 C 11 -18 9 -4 0 0 Z" fill="#7BC67E"/><path d="M0 -2 V -22" stroke="#4E9B4A" stroke-width="1.6" stroke-linecap="round"/></g>
+  <ellipse cx="100" cy="122" rx="48" ry="8" fill="#6B4A33"/>
+  <path d="M52 122 H148 L138 182 Q136 188 128 188 H72 Q64 188 62 182 Z" fill="#E07A4F"/>
+  <rect x="46" y="114" width="108" height="18" rx="9" fill="#C9653D"/>
+  <g transform="translate(100 158)"><circle cx="-17" cy="-4" r="6.5" fill="#4A2E22"/><circle cx="17" cy="-4" r="6.5" fill="#4A2E22"/><circle cx="-15" cy="-6.5" r="2.2" fill="#fff"/><circle cx="19" cy="-6.5" r="2.2" fill="#fff"/><path d="M-10 8q10 10 20 0" stroke="#4A2E22" stroke-width="4.5" fill="none" stroke-linecap="round"/><circle cx="-30" cy="6" r="6" fill="#FFB3A7"/><circle cx="30" cy="6" r="6" fill="#FFB3A7"/></g>
+  <path d="M38 64 Q46 76 38 82 Q30 76 38 64 Z" fill="#8EC5E8"/>
+</g>
 </svg>

@@ -12,6 +12,8 @@ Khi dùng {{APP}}, bạn đồng ý với các điều khoản này.
 
 Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ.
 
+Thông tin chăm cây trong Plantwell chỉ là hướng dẫn chung. Số ngày tưới là mức tham khảo ban đầu: ánh sáng, cỡ chậu, loại đất, mùa và khí hậu đều thay đổi lượng nước cây cần, nên hãy kiểm tra đất trước khi tưới. Thông tin về độ an toàn với thú cưng dựa trên danh sách cây độc và không độc với mèo, chó của ASPCA; danh sách này không đầy đủ và không áp dụng cho mọi loài vật nuôi, giống cây hay con người. Nếu thú cưng hoặc trẻ nhỏ có thể đã ăn phải cây, hãy liên hệ bác sĩ thú y, trung tâm chống độc hoặc gọi cấp cứu ngay.
+
 ## Nội dung
 
 Chữ, thiết kế, biểu tượng và âm thanh trong ứng dụng thuộc về Wellbits Studio hoặc được dùng theo giấy phép (xem Cài đặt → Giấy phép mã nguồn mở).
